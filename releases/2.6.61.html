@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Microbot 2.6.61 release notes</title>
+    <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Microbot 2.6.61: scripts bank at the nearest bank they can reach with the teleports you can use right now, looting and distance checks stop erroring on loading screens, bug reports can be Closed, two new Hub plugins and fixes for Blackjack, AIO Magic, Sailing, Wilderness Agility, Auto Fishing and Dro's Zulrah.">
+    <link rel="canonical" href="https://microbot.cloud/releases/2.6.61.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Microbot">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Microbot 2.6.61 release notes">
+    <meta property="og:description" content="Microbot 2.6.61: scripts bank at the nearest bank they can reach with the teleports you can use right now, looting and distance checks stop erroring on loading screens, bug reports can be Closed, two new Hub plugins and fixes for Blackjack, AIO Magic, Sailing, Wilderness Agility, Auto Fishing and Dro's Zulrah.">
+    <meta property="og:image" content="https://microbot.cloud/images/general/logo.png">
+    <meta property="og:url" content="https://microbot.cloud/releases/2.6.61.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Microbot 2.6.61 release notes">
+    <meta name="twitter:description" content="Microbot 2.6.61: scripts bank at the nearest bank they can reach with the teleports you can use right now, looting and distance checks stop erroring on loading screens, bug reports can be Closed, two new Hub plugins and fixes for Blackjack, AIO Magic, Sailing, Wilderness Agility, Auto Fishing and Dro's Zulrah.">
+    <meta name="theme-color" content="#0e0e0e">
+    <link rel="stylesheet" href="../microbot/app.min.css" media="all">
+    <link rel="stylesheet" href="../microbot/341e4a57816af3ba440d891ca87450ff_framework.css.c1bcd9467a7eeb9006567801face652d.css" media="all">
+    <link rel="stylesheet" href="../microbot/20446cf2d164adcc029377cb04d43d17_flags.css.be60c469fe9d673f833faaa74a81e375.css" media="all">
+    <link rel="stylesheet" href="../microbot/90eb5adf50a8c640f633d47fd7eb1778_core.css.730a336650d62c3b59570edc9065b630.css" media="all">
+    <link rel="stylesheet" href="../microbot/5a0da001ccc2200dc5625c3f3934497d_core_responsive.css.1d08c9ed37ed1cae43d3985a3b2316ad.css" media="all">
+    <link rel="stylesheet" href="../microbot/releases/releases.css">
+</head>
+<body style="background-color:black !important;" class="rn-page ipsApp ipsApp_front ipsClearfix ipsJS_has ipsApp_noTouch">
+<header class="c-header">
+    <!-- Event Start -->
+    <div class="c-events-block py-2">
+        <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
+            <div></div>
+            <a href="https://discord.gg/zaGrfqFEWE" target="_blank" rel="noreferrer noopener"
+               class="c-events-block__right d-flex flex-row align-items-center">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24px" class="me-2" viewBox="0 0 71 55"><title>logo
+                    discord</title>
+                    <g fill="none" class="nc-icon-wrapper">
+                        <g clip-path="url(#clip0)">
+                            <path d="M60.105 4.898A58.55 58.55 0 0 0 45.653.415a.22.22 0 0 0-.233.11 40.784 40.784 0 0 0-1.8 3.697c-5.456-.817-10.886-.817-16.23 0-.485-1.164-1.201-2.587-1.828-3.697a.228.228 0 0 0-.233-.11 58.386 58.386 0 0 0-14.451 4.483.207.207 0 0 0-.095.082C1.578 18.73-.944 32.144.293 45.39a.244.244 0 0 0 .093.167c6.073 4.46 11.955 7.167 17.729 8.962a.23.23 0 0 0 .249-.082 42.08 42.08 0 0 0 3.627-5.9.225.225 0 0 0-.123-.312 38.772 38.772 0 0 1-5.539-2.64.228.228 0 0 1-.022-.378c.372-.279.744-.569 1.1-.862a.22.22 0 0 1 .23-.03c11.619 5.304 24.198 5.304 35.68 0a.219.219 0 0 1 .233.027c.356.293.728.586 1.103.865a.228.228 0 0 1-.02.378 36.384 36.384 0 0 1-5.54 2.637.227.227 0 0 0-.121.315 47.249 47.249 0 0 0 3.624 5.897.225.225 0 0 0 .249.084c5.801-1.794 11.684-4.502 17.757-8.961a.228.228 0 0 0 .092-.164c1.48-15.315-2.48-28.618-10.497-40.412a.18.18 0 0 0-.093-.084zm-36.38 32.427c-3.497 0-6.38-3.211-6.38-7.156 0-3.944 2.827-7.156 6.38-7.156 3.583 0 6.438 3.24 6.382 7.156 0 3.945-2.827 7.156-6.381 7.156zm23.593 0c-3.498 0-6.38-3.211-6.38-7.156 0-3.944 2.826-7.156 6.38-7.156 3.582 0 6.437 3.24 6.38 7.156 0 3.945-2.798 7.156-6.38 7.156z"
+                                  fill="currentColor"></path>
+                        </g>
+                        <defs>
+                            <clippath id="clip0">
+                                <path fill="currentColor" d="M0 0h71v55H0z"></path>
+                            </clippath>
+                        </defs>
+                    </g>
+                </svg>
+                <p class="mb-0">Join us on Discord</p>
+            </a>
+        </div>
+    </div>
+    <div class="c-border-red mb-2"></div>
+    <!-- Event End -->      <!-- Navigation Start -->
+    <nav class="c-nav navbar navbar-expand-sm py-2" style="flex-wrap:nowrap;justify-content: flex-start">
+        <div class="container align-items-stretch">
+            <a class="navbar-brand me-0 me-lg-3 me-xl-5" href="../index.html">
+                <img src="../microbot/logo.png" class="c-nav__logo" loading="lazy" alt="logo">
+            </a>
+            <div class="p-3 p-xl-0" style="line-height: 2rem;width: 100%;" id="navbarMenu">
+                <ul class="navbar-nav me-auto text-center text-xl-left gap-3 gap-xl-4">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.github.com/chsami/microbot" target="_blank">Github</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://discord.gg/zaGrfqFEWE" target="_blank">Discord</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://chatgpt.com/g/g-LM0fGeeXB-microbot-documentation"
+                           target="_blank">ChatGPT</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../releases.html">Releases</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../plugins.html">Plugins</a>
+                    </li>
+                </ul>
+            </div>
+
+            <ul id="elMobileNav"
+                class="ipsList_inline ipsResponsive_hideDesktop ipsResponsive_block my-auto d-flex gx-2"
+                data-controller="core.front.core.mobileNav" data-default="all">
+
+                <li class="navbar-toggler my-auto py-3 position-relative" data-ipsdrawer=""
+                    data-ipsdrawer-drawerelem="#elMobileDrawer">
+                    <a href="#">
+                        <i class="fa fa-navicon"></i>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <!-- Navigation End -->
+</header>
+
+<main>
+    <section class="rn-hero">
+        <div class="container">
+            <div>
+            <div class="rn-eyebrow">Release notes</div>
+            <h1>Microbot 2.6.61</h1>
+            <p class="rn-tagline">Scripts bank at the bank they can reach, and closed bug reports</p>
+            <div class="rn-meta">
+                <span><strong>November 21, 2026</strong></span>
+                <span>by Microbot Team</span>
+            </div>
+            <div class="rn-actions">
+                <a class="c-button c-button--primary" href="../index.html">Download Microbot</a>
+                <a class="c-button" href="../releases.html">All releases</a>
+            </div>
+            </div>
+            <div class="rn-hero-art"><img class="rn-sprite" src="../images/releases/2.6.61/bank.png" alt=""></div>
+        </div>
+    </section>
+
+    <div class="rn-shell">
+        <div class="rn-layout">
+        <aside class="rn-toc" aria-label="In this release">
+            <div class="rn-toc-title">In this release</div>
+            <ol>
+                <li><a href="#banking">Nearest bank</a></li>
+                <li><a href="#reports">Closed bug reports</a></li>
+                <li><a href="#loading">Loading screens</a></li>
+                <li><a href="#new-plugins">Hub: new plugins</a></li>
+                <li><a href="#hub">Hub: fixes</a></li>
+                <li><a href="#launcher">Launcher 3.2.37</a></li>
+                <li><a href="#developers">For script developers</a></li>
+                <li><a href="#update">How to update</a></li>
+            </ol>
+        </aside>
+        <article class="rn-article">
+            <details class="rn-toc-mobile">
+                <summary>In this release</summary>
+                <ol>
+                <li><a href="#banking">Nearest bank</a></li>
+                <li><a href="#reports">Closed bug reports</a></li>
+                <li><a href="#loading">Loading screens</a></li>
+                <li><a href="#new-plugins">Hub: new plugins</a></li>
+                <li><a href="#hub">Hub: fixes</a></li>
+                <li><a href="#launcher">Launcher 3.2.37</a></li>
+                <li><a href="#developers">For script developers</a></li>
+                <li><a href="#update">How to update</a></li>
+                </ol>
+            </details>
+<p class="rn-lede">2.6.61 is about scripts that wandered off or tripped over a loading screen. When a script goes to bank, it now picks the nearest bank or deposit box using only the teleports you can use at that moment, so AIO Fighter in the Fremennik Slayer Dungeon no longer runs on foot toward Lumbridge. Looting and distance checks stop throwing errors during world hops and loading screens. In My reports, a bug report we stop working on now says Closed instead of "Being looked at" forever. On the Hub there are two new plugins, [Dro] Recorder and Scoots Auto Herb, Tree, Fruit Farmer, plus fixes to Blackjack, AIO Magic, Sailing, Wilderness Agility, Auto Fishing, [Dro] Zulrah and Dro's Inferno and Colosseum Prayers. The launcher can now start RuneLite logged in as the character you pick.</p>
+<h2 id="banking">Scripts bank at the bank you can actually reach</h2>
+<p><img alt="" class="rn-sprite rn-inline-icon" src="../images/releases/2.6.61/bank.png"/>A bug report sent from inside the client showed AIO Fighter in the Fremennik Slayer Dungeon going to bank. The log named Lumbridge as the nearest bank, and the character left the dungeon and ran south on foot, past the Seers' Village bank it had used on the trip before, on a walk of about 890 tiles.</p>
+<div class="rn-compare">
+<div class="is-before">
+<div class="rn-compare-label">2.6.60</div>
+<p>The client chose the bank with the teleports it had loaded for your previous walk, which still included the home teleport, so Lumbridge looked closest. Then the walker checked again, saw you were in combat, refused the home teleport and walked to Lumbridge anyway.</p>
+</div>
+<div class="is-after">
+<div class="rn-compare-label">2.6.61</div>
+<p>The bank is chosen with the teleports you can use right now. In combat the home teleport is left out, so the script heads for a bank it can really get to quickly, such as the one in Seers' Village, instead of Lumbridge.</p>
+</div>
+</div>
+<ul class="rn-iconlist">
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.61/bank.png"/></span><strong>Deposit boxes too.</strong> Scripts that walk to the nearest deposit box, such as Auto Fishing at the Port Sarim deposit box, use the same up-to-date list of teleports.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.61/walker.png"/></span><strong>Every script that banks.</strong> The fix is in the client, so AIO Fighter, Slayer, Auto Fishing and any other Hub plugin that asks for the nearest bank get it without an update. If a fight starts in the split second between choosing the bank and starting the walk, the old long walk can still happen, but that window is now under a second instead of the whole time since your last walk.</li>
+</ul>
+<h2 id="reports">Closed bug reports in My reports</h2>
+<p><img alt="" class="rn-sprite rn-inline-icon" src="../images/releases/2.6.61/bug-report.png"/>Say you reported that Web Walker gets stuck at the Varrock east bank door, and we replied in My reports asking "Which bank were you walking to?". If you never got round to answering, that report said "Being looked at" forever, even though nobody was working on it.</p>
+<ul class="rn-iconlist">
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.61/bug-report.png"/></span><strong>A neutral Closed status.</strong> After 14 days without an answer, when a report turns out to be a feature request, or when we need more logging, we can now close it. In My reports it reads "Closed", in the same grey as "Won't be fixed", with our note underneath, for example: "We didn't hear back from you, so we're closing this one. If it still happens, send a new report."</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.61/bug-report.png"/></span><strong>No popup.</strong> A closed report doesn't send a popup or a game message. The red bug button marks it as new, so you see it the next time you open My reports. The answer box goes away, because the question is no longer open.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.61/bug-report.png"/></span><strong>Closed is not "won't fix".</strong> It means we stopped working on that report, not that we decided against fixing it. If a closed report has no note, you see "Want to know why? Ask on Discord and mention MB-XXXXXX." with your report number.</li>
+</ul>
+<h2 id="loading">No errors during loading screens</h2>
+<p><img alt="" class="rn-sprite rn-inline-icon" src="../images/releases/2.6.61/loot.png"/>For a tick or two after a login, a world hop or a region load, the client doesn't know where you stand yet. Two parts of the client didn't expect that and threw an error, which ended the script's loop for that round.</p>
+<ul class="rn-iconlist">
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.61/loot.png"/></span><strong>Looting waits a tick.</strong> [Dro] AIO Slayer hit a "Slayer script error:" in the middle of picking up a drop. While your position is unknown, looting now collects nothing for that tick and picks the drop up on the next one. This covers every plugin that loots through the client, including AIO Fighter.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.61/walker.png"/></span><strong>Distance checks in instances.</strong> Inside an instance, a distance check with no known position crashed. PyreFox hit it 16 times in one burst, once every tick. The check now answers "unknown distance", the same answer it already gave outside instances, and the script carries on.</li>
+</ul>
+<h2 id="new-plugins">Hub: two new plugins</h2>
+<p>Search for the names in the Microbot Hub tab to install them.</p>
+<div class="rn-plugin-list">
+<div class="rn-plugin">
+<div class="rn-plugin-name"><span class="rn-plugin-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.61/farming.png"/></span><span>Scoots Auto Herb, Tree, Fruit Farmer<span class="rn-plugin-version">1.10.17</span></span></div>
+<div class="rn-plugin-body"><p>Runs herb patches, regular trees and fruit trees, each on its own timer, so a herb run every 80 minutes and a maple run when the trees are grown fit into one session. Turn on the herb patches you can reach, pick your seed, and stock saplings, a rake and a spade for trees. With <strong>Pay Gardener to Clear</strong> on, it pays the gardener 200 coins to clear each grown tree after the health check; with it off, bring an axe. For the Brimhaven fruit tree it takes antipoison and five pieces of cooked food such as lobster or shark, and puts Brimhaven off when it can't find them. Buying seeds on the Grand Exchange when you run out is off by default; turned on, it buys 100 seeds at +99% with a free GE slot and coins from your bank. If it stops on a failure, fix the cause, tick <strong>Clear failure and resume</strong> and start it again. Based on Mocrosoft's AutoFarmer, with additions by Scoots.</p></div>
+</div>
+<div class="rn-plugin">
+<div class="rn-plugin-name"><span class="rn-plugin-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.61/microbot-hub.png"/></span><span>[Dro] Recorder<span class="rn-plugin-version">1.3.4</span></span></div>
+<div class="rn-plugin-body"><p>Records what happens in your game to files on your own computer, under <code>.runelite/dro-recorder</code>, so you can go back over a fight tick by tick. Each tick it saves your position, health, prayer, gear, inventory and camera, plus projectiles, attacks, deaths, chat and mouse clicks. With <strong>Automatic arena recording</strong> on, it starts by itself when you enter the Inferno, the Fortis Colosseum or the Fight Caves, keeps going through loading screens, and stops when you die, kill Zuk, Sol Heredit or TzTok-Jad, or leave. In the Colosseum it also writes down which modifiers you were offered and picked each wave. Ctrl+F7 to Ctrl+F9 drop a marker (safespot, mistake, important) into the recording and Ctrl+F10 pauses it. It doesn't play for you: there is no prayer or movement logic in it. Recordings are never deleted automatically, so clear the folder now and then.</p></div>
+</div>
+</div>
+<h2 id="hub">Hub: fixes and updates</h2>
+<ul class="rn-iconlist">
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.61/jug-of-wine.png"/></span><strong>Blackjack 1.1.34:</strong> with auto wine restock on, a player ran out of noted wine while holding one jug. The script walked out through the curtain and straight back in without buying anything, every 7 seconds for 8 minutes, with Hitpoints below the heal threshold. Now, when you hold fewer jugs than you need, it buys wine from Faisal and waits up to 3 seconds for the jugs to arrive. If Faisal is out of stock it stops with "Faisal is out of jugs of wine; hop to a world with wine in stock", and after three purchases that add nothing it stops with "Faisal sold no wine; hop to a world with wine in stock".</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.61/magic.png"/></span><strong>AIO Magic 1.2.10:</strong> in Stun mode, casting Curse on rats, the script selected the spell and clicked the rat about twice for every cast that actually went off, at short, regular intervals that looked automated. It now waits for the cast to fire and for the 5-tick spell delay before casting again, and retries straight away only when a click didn't start a cast. With an NPC name that matches nothing, "Unable to find NPC" shows up about once every 3 seconds instead of 5 times a second.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.61/sailing.png"/></span><strong>Sailing 2.2.64:</strong> with Auto Navigate on in a Barracuda trial such as Jubbly Jive, the boat could run into a rock and sit there for more than 6 minutes. After about 9 seconds without getting closer to the next waypoint, the script now lowers the sails, turns away and tries again, with "Sailing trials: boat looks stuck, turning away to get free (try 1 of 3)." in chat. If three tries don't free it, it stops and tells you to steer into open water yourself and turn the plugin on again. Your trial keeps running.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.61/looting-bag.png"/></span><strong>Wilderness Agility 1.6.5:</strong> after a death on the course, the looting bag was still in the gravestone, and with "Withdraw Looting Bag" on the plugin deposited everything, withdrew the knife and coins, found no bag, and deposited everything again, every 13 seconds. It now carries on without a bag and tells you once that loot goes to your inventory, and that you can get a new bag from Wilderness monsters or turn the setting off. If the knife or coins are missing, it stops after three tries and says what to put in your bank.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.61/trident-of-the-seas.png"/></span><strong>[Dro] Zulrah 1.10.21:</strong> an Inventory Setup with a Trident of the seas (full) stopped matching once the trident used a few charges, because its name loses "(full)". Magic swaps put on the robes and book but not the trident, so you fought unarmed: 35 Attack clicks in 2.5 minutes walked you toward Zulrah, sometimes with "I can't reach that!". Charged weapons now match whatever their charge. At the sacrificial boat, accounts that only see "Board" instead of "Quick-board" no longer get stuck: the script clicks Board and answers Yes.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.61/prayer.png"/></span><strong>[Dro] Inferno Prayers 1.0.13 and [Dro] Colosseum Prayers 1.0.102:</strong> stopping the plugin, or switching between fixed, resizable or stretched mode, while you were clicking or dragging could throw an error and lose that click. The click is now dropped quietly. Inferno Prayers has a new version number this time, so existing installs also get last release's change that keeps protection prayers held on.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.61/fishing.png"/></span><strong>Auto Fishing 1.0.16:</strong> at the bank it now deposits everything except the tools and bait for your fish, so a stray item picked up along the way no longer takes up a slot. With no room for a tool it stops with, for example, "AutoFishing stopped: no free inventory space for Lobster pot. Free some space, then start again." Below combat level 15 it skips the Draynor Village spot, where the dark wizards attack you, and it can cook on coloured fires from firelighters and Forestry.</li>
+</ul>
+<h2 id="launcher">Launcher 3.2.37: pick a character for RuneLite</h2>
+<p><img alt="" class="rn-sprite rn-inline-icon" src="../images/releases/2.6.61/login.png"/>The <strong>Microbot in RuneLite</strong> card has a new <strong>Log in as</strong> row. Pick one of your launcher's Jagex characters, press Open RuneLite, and RuneLite starts logged in as that character: "RuneLite is starting as Lynx Titan. Microbot will be in the sidebar." Choose <strong>None (I'll log in inside RuneLite)</strong> to log in yourself.</p>
+<ul class="rn-iconlist">
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.61/login.png"/></span><strong>Add Jagex account</strong> logs in from the card. When a character's saved login has expired, the button becomes <strong>Log in again</strong>, and Open RuneLite waits until you've renewed it.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.61/login.png"/></span><strong>Proxies.</strong> RuneLite doesn't use proxies. If the character you pick has one in the Microbot client, the card tells you it will connect from your own IP, and that you should play it in the Microbot client to keep the proxy.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.61/login.png"/></span><strong>Your existing auto-login stays.</strong> Until you pick something, the card shows the character RuneLite already logs in as, marked "(last used)", and leaves that login alone.</li>
+</ul>
+<h2 id="developers">For script developers</h2>
+<ul>
+<li><code>Rs2Bank</code> nearest-bank selection and <code>Rs2DepositBox.getNearestDepositBox</code> plan with <code>RefreshPolicy.ALWAYS</code>, so the target is chosen with the transports usable at that moment. This covers <code>walkToDepositBox</code>, <code>walkToAndUseDepositBox</code> and the walk-back searches.</li>
+<li><code>Rs2LootEngine</code> collects nothing while <code>Rs2Player.getWorldLocation()</code> is <code>null</code>. <code>Builder.loot()</code> then returns <code>true</code>, so a script that treats that as "done" may move on one tick early and come back for the drop.</li>
+<li><code>Rs2Player.distanceTo(WorldPoint)</code> returns <code>Integer.MAX_VALUE</code> when the player location or the endpoint is <code>null</code>, inside and outside instances.</li>
+<li><code>BugReportStatus.CLOSED</code> (<code>"closed"</code>) is a new bug report status.</li>
+<li>The 2.6.60 release was merged back into <code>development</code>, with no change for players.</li>
+</ul>
+<h2 id="update">How to update</h2>
+<p><img alt="" class="rn-sprite rn-inline-icon" src="../images/releases/2.6.61/microbot-hub.png"/>Restart Microbot to get client 2.6.61. The plugin updates went out on the Hub on November 21: plugins you already have update from their row in the Microbot Hub panel, and the two new plugins are in the Hub tab. When launcher 3.2.37 is out, the launcher tells you "Microbot Launcher 3.2.37 is available" and you update it from there. Your settings stay as they are.</p>
+<p class="rn-credit">Game images © Jagex Ltd., via the <a href="https://oldschool.runescape.wiki" rel="noopener" target="_blank">Old School RuneScape Wiki</a>.</p>
+
+<nav class="rn-pager" aria-label="More releases">
+    <a class="rn-pager-prev" href="2.6.60.html"><small>Previous release</small><span>2.6.60</span></a>
+</nav>
+        </article>
+        </div>
+    </div>
+</main>
+
+<footer class="c-footer pt-5">
+    <div class="container">
+        <div class="row justify-content-center align-items-start g-4">
+            <div class="text-center" style="width:20rem">
+                <img src="../microbot/logo.png" class="c-footer--logo" loading="lazy" alt="footer">
+                <div class="c-content-divider mt-3 mb-3"></div>
+                <ul class="d-flex align-items-center justify-content-center gap-4 m-auto text-center">
+                    <li>
+                        <a href="https://discord.gg/zaGrfqFEWE" target="_blank" rel="noreferrer noopener">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24px" viewBox="0 0 71 55"><title>logo
+                                discord</title>
+                                <g fill="none" class="nc-icon-wrapper">
+                                    <g clip-path="url(#clip0)">
+                                        <path d="M60.105 4.898A58.55 58.55 0 0 0 45.653.415a.22.22 0 0 0-.233.11 40.784 40.784 0 0 0-1.8 3.697c-5.456-.817-10.886-.817-16.23 0-.485-1.164-1.201-2.587-1.828-3.697a.228.228 0 0 0-.233-.11 58.386 58.386 0 0 0-14.451 4.483.207.207 0 0 0-.095.082C1.578 18.73-.944 32.144.293 45.39a.244.244 0 0 0 .093.167c6.073 4.46 11.955 7.167 17.729 8.962a.23.23 0 0 0 .249-.082 42.08 42.08 0 0 0 3.627-5.9.225.225 0 0 0-.123-.312 38.772 38.772 0 0 1-5.539-2.64.228.228 0 0 1-.022-.378c.372-.279.744-.569 1.1-.862a.22.22 0 0 1 .23-.03c11.619 5.304 24.198 5.304 35.68 0a.219.219 0 0 1 .233.027c.356.293.728.586 1.103.865a.228.228 0 0 1-.02.378 36.384 36.384 0 0 1-5.54 2.637.227.227 0 0 0-.121.315 47.249 47.249 0 0 0 3.624 5.897.225.225 0 0 0 .249.084c5.801-1.794 11.684-4.502 17.757-8.961a.228.228 0 0 0 .092-.164c1.48-15.315-2.48-28.618-10.497-40.412a.18.18 0 0 0-.093-.084zm-36.38 32.427c-3.497 0-6.38-3.211-6.38-7.156 0-3.944 2.827-7.156 6.38-7.156 3.583 0 6.438 3.24 6.382 7.156 0 3.945-2.827 7.156-6.381 7.156zm23.593 0c-3.498 0-6.38-3.211-6.38-7.156 0-3.944 2.826-7.156 6.38-7.156 3.582 0 6.437 3.24 6.38 7.156 0 3.945-2.798 7.156-6.38 7.156z"
+                                              fill="currentColor"></path>
+                                    </g>
+                                    <defs>
+                                        <clippath id="clip0">
+                                            <path fill="currentColor" d="M0 0h71v55H0z"></path>
+                                        </clippath>
+                                    </defs>
+                                </g>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://github.com/chsami/microbot/releases" target="_blank" rel="noreferrer noopener">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24px" viewBox="0 0 16 16"><title>data
+                                download</title>
+                                <g fill="currentColor" class="nc-icon-wrapper">
+                                    <path d="M14,10a1,1,0,0,0-1,1v2H3V11a1,1,0,0,0-2,0v2a2,2,0,0,0,2,2H13a2,2,0,0,0,2-2V11A1,1,0,0,0,14,10Z"></path>
+                                    <path data-color="color-2"
+                                          d="M7.293,10.707a1,1,0,0,0,1.414,0l4-4a1,1,0,1,0-1.414-1.414L9,7.586V2A1,1,0,0,0,7,2V7.586L4.707,5.293A1,1,0,0,0,3.293,6.707Z"></path>
+                                </g>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="c-footer-cc py-2 mt-5">
+        <div class="container">
+            <p class="text-center c-text-faded mb-0">Microbot © 2026. All Rights Reserved. - <a href="../privacy.html"
+                                                                                                target="_blank">Privacy
+                Policy</a> -
+                <a href="../terms.html"
+                   target="_blank">Terms of service</a></p>
+        </div>
+    </div>
+</footer>
+<script>
+    document.querySelectorAll('.rn-article img, .rn-article video').forEach(function (m) {
+        function hide() {
+            var box = m.closest('.rn-gallery') && m.closest('.rn-gallery').children.length > 1 ? m : (m.closest('figure') || m);
+            box.style.display = 'none';
+        }
+        if (m.tagName === 'IMG' && m.complete && m.naturalWidth === 0 && m.getAttribute('src')) hide();
+        m.addEventListener('error', hide);
+    });
+</script>
+</body>
+</html>

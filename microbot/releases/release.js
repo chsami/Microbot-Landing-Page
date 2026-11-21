@@ -1,5 +1,13 @@
 const releases = [
     {
+        date: new Date('11/21/2026'), //MM/dd/YYYY
+        version: '2.6.61',
+        icon: 'images/releases/2.6.61/bank.png',
+        title: '2.6.61 Release - Scripts bank at the bank they can reach, and closed bug reports',
+        content: "Scripts pick the nearest bank or deposit box using only the teleports you can use right now, so AIO Fighter no longer walks to Lumbridge from the Fremennik Slayer Dungeon, looting and distance checks stop erroring during world hops and loading screens, My reports can show a report as Closed, two new Hub plugins ([Dro] Recorder and Scoots Auto Herb, Tree, Fruit Farmer), Hub fixes to Blackjack, AIO Magic, Sailing, Wilderness Agility, Auto Fishing, [Dro] Zulrah and Dro's prayer plugins, and a character picker in launcher 3.2.37.",
+        author: 'Microbot Team'
+    },
+    {
         date: new Date('11/20/2026'), //MM/dd/YYYY
         version: '2.6.60',
         icon: 'images/releases/2.6.60/walker.png',

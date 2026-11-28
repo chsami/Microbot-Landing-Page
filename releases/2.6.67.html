@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Microbot 2.6.67 release notes</title>
+    <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Microbot 2.6.67: inventory setups put on Graceful and other weight-reducing gear saved while worn, scripts click the game scene again with stretched interface layouts, bank PIN entry confirms your PIN and stops before a bank lock, the walker reaches the Brine Rat Cavern, and Hub fixes for Clue Solver, Cooking, Dro Efficient Walker and Auto Farmer.">
+    <link rel="canonical" href="https://microbot.cloud/releases/2.6.67.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Microbot">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Microbot 2.6.67 release notes">
+    <meta property="og:description" content="Microbot 2.6.67: inventory setups put on Graceful and other weight-reducing gear saved while worn, scripts click the game scene again with stretched interface layouts, bank PIN entry confirms your PIN and stops before a bank lock, the walker reaches the Brine Rat Cavern, and Hub fixes for Clue Solver, Cooking, Dro Efficient Walker and Auto Farmer.">
+    <meta property="og:image" content="https://microbot.cloud/images/general/logo.png">
+    <meta property="og:url" content="https://microbot.cloud/releases/2.6.67.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Microbot 2.6.67 release notes">
+    <meta name="twitter:description" content="Microbot 2.6.67: inventory setups put on Graceful and other weight-reducing gear saved while worn, scripts click the game scene again with stretched interface layouts, bank PIN entry confirms your PIN and stops before a bank lock, the walker reaches the Brine Rat Cavern, and Hub fixes for Clue Solver, Cooking, Dro Efficient Walker and Auto Farmer.">
+    <meta name="theme-color" content="#0e0e0e">
+    <link rel="stylesheet" href="../microbot/app.min.css" media="all">
+    <link rel="stylesheet" href="../microbot/341e4a57816af3ba440d891ca87450ff_framework.css.c1bcd9467a7eeb9006567801face652d.css" media="all">
+    <link rel="stylesheet" href="../microbot/20446cf2d164adcc029377cb04d43d17_flags.css.be60c469fe9d673f833faaa74a81e375.css" media="all">
+    <link rel="stylesheet" href="../microbot/90eb5adf50a8c640f633d47fd7eb1778_core.css.730a336650d62c3b59570edc9065b630.css" media="all">
+    <link rel="stylesheet" href="../microbot/5a0da001ccc2200dc5625c3f3934497d_core_responsive.css.1d08c9ed37ed1cae43d3985a3b2316ad.css" media="all">
+    <link rel="stylesheet" href="../microbot/releases/releases.css">
+</head>
+<body style="background-color:black !important;" class="rn-page ipsApp ipsApp_front ipsClearfix ipsJS_has ipsApp_noTouch">
+<header class="c-header">
+    <!-- Event Start -->
+    <div class="c-events-block py-2">
+        <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
+            <div></div>
+            <a href="https://discord.gg/zaGrfqFEWE" target="_blank" rel="noreferrer noopener"
+               class="c-events-block__right d-flex flex-row align-items-center">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24px" class="me-2" viewBox="0 0 71 55"><title>logo
+                    discord</title>
+                    <g fill="none" class="nc-icon-wrapper">
+                        <g clip-path="url(#clip0)">
+                            <path d="M60.105 4.898A58.55 58.55 0 0 0 45.653.415a.22.22 0 0 0-.233.11 40.784 40.784 0 0 0-1.8 3.697c-5.456-.817-10.886-.817-16.23 0-.485-1.164-1.201-2.587-1.828-3.697a.228.228 0 0 0-.233-.11 58.386 58.386 0 0 0-14.451 4.483.207.207 0 0 0-.095.082C1.578 18.73-.944 32.144.293 45.39a.244.244 0 0 0 .093.167c6.073 4.46 11.955 7.167 17.729 8.962a.23.23 0 0 0 .249-.082 42.08 42.08 0 0 0 3.627-5.9.225.225 0 0 0-.123-.312 38.772 38.772 0 0 1-5.539-2.64.228.228 0 0 1-.022-.378c.372-.279.744-.569 1.1-.862a.22.22 0 0 1 .23-.03c11.619 5.304 24.198 5.304 35.68 0a.219.219 0 0 1 .233.027c.356.293.728.586 1.103.865a.228.228 0 0 1-.02.378 36.384 36.384 0 0 1-5.54 2.637.227.227 0 0 0-.121.315 47.249 47.249 0 0 0 3.624 5.897.225.225 0 0 0 .249.084c5.801-1.794 11.684-4.502 17.757-8.961a.228.228 0 0 0 .092-.164c1.48-15.315-2.48-28.618-10.497-40.412a.18.18 0 0 0-.093-.084zm-36.38 32.427c-3.497 0-6.38-3.211-6.38-7.156 0-3.944 2.827-7.156 6.38-7.156 3.583 0 6.438 3.24 6.382 7.156 0 3.945-2.827 7.156-6.381 7.156zm23.593 0c-3.498 0-6.38-3.211-6.38-7.156 0-3.944 2.826-7.156 6.38-7.156 3.582 0 6.437 3.24 6.38 7.156 0 3.945-2.798 7.156-6.38 7.156z"
+                                  fill="currentColor"></path>
+                        </g>
+                        <defs>
+                            <clippath id="clip0">
+                                <path fill="currentColor" d="M0 0h71v55H0z"></path>
+                            </clippath>
+                        </defs>
+                    </g>
+                </svg>
+                <p class="mb-0">Join us on Discord</p>
+            </a>
+        </div>
+    </div>
+    <div class="c-border-red mb-2"></div>
+    <!-- Event End -->      <!-- Navigation Start -->
+    <nav class="c-nav navbar navbar-expand-sm py-2" style="flex-wrap:nowrap;justify-content: flex-start">
+        <div class="container align-items-stretch">
+            <a class="navbar-brand me-0 me-lg-3 me-xl-5" href="../index.html">
+                <img src="../microbot/logo.png" class="c-nav__logo" loading="lazy" alt="logo">
+            </a>
+            <div class="p-3 p-xl-0" style="line-height: 2rem;width: 100%;" id="navbarMenu">
+                <ul class="navbar-nav me-auto text-center text-xl-left gap-3 gap-xl-4">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.github.com/chsami/microbot" target="_blank">Github</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://discord.gg/zaGrfqFEWE" target="_blank">Discord</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://chatgpt.com/g/g-LM0fGeeXB-microbot-documentation"
+                           target="_blank">ChatGPT</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../releases.html">Releases</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../plugins.html">Plugins</a>
+                    </li>
+                </ul>
+            </div>
+
+            <ul id="elMobileNav"
+                class="ipsList_inline ipsResponsive_hideDesktop ipsResponsive_block my-auto d-flex gx-2"
+                data-controller="core.front.core.mobileNav" data-default="all">
+
+                <li class="navbar-toggler my-auto py-3 position-relative" data-ipsdrawer=""
+                    data-ipsdrawer-drawerelem="#elMobileDrawer">
+                    <a href="#">
+                        <i class="fa fa-navicon"></i>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <!-- Navigation End -->
+</header>
+
+<main>
+    <section class="rn-hero">
+        <div class="container">
+            <div>
+            <div class="rn-eyebrow">Release notes</div>
+            <h1>Microbot 2.6.67</h1>
+            <p class="rn-tagline">Inventory setups put your gear on, bank PINs stop before a lockout, and clicks reach the game again</p>
+            <div class="rn-meta">
+                <span><strong>November 28, 2026</strong></span>
+                <span>by Microbot Team</span>
+            </div>
+            <div class="rn-actions">
+                <a class="c-button c-button--primary" href="../index.html">Download Microbot</a>
+                <a class="c-button" href="../releases.html">All releases</a>
+            </div>
+            </div>
+            <div class="rn-hero-art"><img class="rn-sprite" src="../images/releases/2.6.67/inventory-setups.png" alt=""></div>
+        </div>
+    </section>
+
+    <div class="rn-shell">
+        <div class="rn-layout">
+        <aside class="rn-toc" aria-label="In this release">
+            <div class="rn-toc-title">In this release</div>
+            <ol>
+                <li><a href="#inventory-setups">Inventory setups</a></li>
+                <li><a href="#scene-clicks">Clicks on the game scene</a></li>
+                <li><a href="#bank-pin">Bank PIN</a></li>
+                <li><a href="#walker">Walker and teleports</a></li>
+                <li><a href="#local-plugins">Your own plugin JARs</a></li>
+                <li><a href="#hub">Hub plugins</a></li>
+                <li><a href="#launcher">Launcher</a></li>
+                <li><a href="#developers">For script developers</a></li>
+                <li><a href="#update">How to update</a></li>
+            </ol>
+        </aside>
+        <article class="rn-article">
+            <details class="rn-toc-mobile">
+                <summary>In this release</summary>
+                <ol>
+                <li><a href="#inventory-setups">Inventory setups</a></li>
+                <li><a href="#scene-clicks">Clicks on the game scene</a></li>
+                <li><a href="#bank-pin">Bank PIN</a></li>
+                <li><a href="#walker">Walker and teleports</a></li>
+                <li><a href="#local-plugins">Your own plugin JARs</a></li>
+                <li><a href="#hub">Hub plugins</a></li>
+                <li><a href="#launcher">Launcher</a></li>
+                <li><a href="#developers">For script developers</a></li>
+                <li><a href="#update">How to update</a></li>
+                </ol>
+            </details>
+<p class="rn-lede">2.6.67 fixes three things that could leave a script standing still. Inventory setups now put on the Graceful hood and Boots of lightness they take out of the bank. Scripts click the fishing spot or deposit box in front of you again when an interface layout plugin has stretched the side panel across the screen. Bank PIN entry checks that the game accepted your PIN and stops after three wrong tries, one short of the bank locking you out. The walker also learned the way into the Brine Rat Cavern and how to use a worn Hunter cape. On the Hub, Clue Solver, Cooking, [Dro] Efficient Walker and Auto Farmer got fixes, and the launcher now lists the proxies that come with your Microbot plan.</p>
+<h2 id="inventory-setups">Inventory setups put on what they take out</h2>
+<p><img alt="" class="rn-sprite rn-inline-icon" src="../images/releases/2.6.67/inventory-setups.png"/>A player told us through the in-client bug report that their setup got stuck halfway, both from the QoL plugin and from Herb runner. Weight-reducing gear has one item id while you wear it and another while it sits in the bank or your inventory. A setup that you saved while wearing the gear remembers the worn id, and that is where it went wrong.</p>
+<div class="rn-compare">
+<div class="is-before">
+<div class="rn-compare-label">2.6.66</div>
+<p>You load a Graceful setup you saved while wearing it. The loader withdraws the Graceful hood and the Boots of lightness, then leaves them in your inventory and pauses with "missing gear Graceful hood ... pausing". The other Graceful pieces go on as normal, and the hood sitting in your inventory also makes the inventory layout check fail.</p>
+</div>
+<div class="is-after">
+<div class="rn-compare-label">2.6.67</div>
+<p>The loader puts on the copy you actually hold, whatever id the setup saved, and the setup finishes. This works the same when the item is already in your inventory and when it comes out of the bank.</p>
+</div>
+</div>
+<ul class="rn-iconlist">
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.67/bank.png"/></span><strong>Scripts that withdraw and wear.</strong> Any script that takes a piece of gear out of the bank and puts it on in one go now wears the item that landed in your inventory, so it no longer waits for an item that never shows up. You don't need to save your setups again.</li>
+</ul>
+<h2 id="scene-clicks">Clicks reach the game scene again</h2>
+<p><img alt="" class="rn-sprite rn-inline-icon" src="../images/releases/2.6.67/fishing.png"/>Since 2.6.60, scripts skip a target that is hidden behind the side panel, chat box or minimap. For some players that check blocked the whole screen.</p>
+<div class="rn-compare">
+<div class="is-before">
+<div class="rn-compare-label">2.6.66</div>
+<p>You run Auto Fishing at the anglerfish spot in the resizable classic layout. The spot is right next to you, but the script never clicks it. The chat box repeats "Can't click Rod Fishing spot - it is behind the chatbox, side panel or minimap", the camera turns, and the same happens again. Banking fails the same way on the deposit box.</p>
+</div>
+<div class="is-after">
+<div class="rn-compare-label">2.6.67</div>
+<p>The script clicks the fishing spot and the deposit box. Only the parts of the screen that really show the chat box, side panel or minimap are kept clear.</p>
+</div>
+</div>
+<ul class="rn-iconlist">
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.67/fishing.png"/></span><strong>Stretched interface layouts.</strong> The player in the report had the Interface Layout plugin loaded, which can stretch the frame around the side panel or chat box over the whole game screen. The client treated that frame as one big panel. It now looks at what is drawn inside a frame that covers most of the screen, and only steers clear of those parts.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.67/walker.png"/></span><strong>Every kind of click.</strong> The fix covers clicks on NPCs, objects and ground items, walker clicks, and hovers, for every script.</li>
+</ul>
+<h2 id="bank-pin">Bank PIN entry checks before it carries on</h2>
+<p><img alt="" class="rn-sprite rn-inline-icon" src="../images/releases/2.6.67/bank.png"/>If you saved a bank PIN in your profile, the client types it for you when a bank or the Grand Exchange asks for it. Before this release it reported success as soon as it had typed, and a wrong saved PIN was sent again and again. Four wrong PINs lock your bank for 10 minutes.</p>
+<div class="rn-compare">
+<div class="is-before">
+<div class="rn-compare-label">2.6.66</div>
+<p>You changed your PIN in game but not in your profile. A script opens the bank, the client types the old PIN, the game says "That number was incorrect", and the client types it again and again until the bank locks.</p>
+</div>
+<div class="is-after">
+<div class="rn-compare-label">2.6.67</div>
+<p>After the first wrong PIN you see "Bank PIN was not accepted by the game (attempt 1 of 3). The saved PIN may be wrong: check the Bank PIN in the Profiles tab. Microbot tries again in 20 seconds and stops after 3 attempts." After three wrong tries it stops typing, one short of the lock.</p>
+</div>
+</div>
+<ul class="rn-iconlist">
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.67/bank.png"/></span><strong>Success means the game said yes.</strong> Entry only counts as done once the PIN pad has closed and the game has confirmed the PIN, either with "You have correctly entered your PIN." or by opening the bank. A correct PIN resets the count of wrong tries. Logging out and in does not.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.67/bank.png"/></span><strong>Click mode finishes the PIN.</strong> The pad shuffles its buttons after every digit, and the button under your mouse shows no number. When the next digit landed under the mouse, click entry gave up after about 30 seconds. It now finds every button and only clicks the unlabelled one when the other nine show the other nine digits.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.67/bank.png"/></span><strong>Taking over the mouse.</strong> If you move the mouse or type while the PIN is being entered, you see "Bank PIN paused while you use the mouse or keyboard" once, instead of "keypad did not respond in time" twice, and entry carries on from the next digit about 2 seconds after you stop. Entry also stops if a login happens partway through, since another account may now be logged in.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.67/profile.png"/></span><strong>The Bank PIN field in your profile.</strong> It takes exactly 4 digits. Typing "123" shows "Bank PIN must be exactly 4 digits (0-9). Nothing was saved." under the field, and the card stays open until you fix it or press Esc. Leaving the field empty keeps your saved PIN, a Remove box deletes it, and a new PIN is used right away.</li>
+</ul>
+<h2 id="walker">Walker and teleports</h2>
+<ul class="rn-iconlist">
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.67/spade.png"/></span><strong>The way into the Brine Rat Cavern.</strong> With a Brine Rats slayer task, [Dro] AIO Slayer found the cavern but said it had no accessible location, tried a few times and stopped. The walker didn't know you get in by digging with a spade on the mud patch east of Rellekka. It now digs there when you carry a spade and Olaf's Quest has reached the digging step, and it walks out through the cave exit on the way back. Members only.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.67/hunter-cape.png"/></span><strong>Feldip Hills on a worn Hunter cape.</strong> The walker looked for a Feldip Hills option on the cape, but a worn Hunter cape calls it Carnivorous Chinchompas. The teleport failed, the client log showed "Hunter cape does not have a subaction=feldip hills", and after three tries the walker took a longer route. It now picks Carnivorous Chinchompas and teleports. The Black Chinchompas teleport already worked.</li>
+</ul>
+<h2 id="local-plugins">Your own plugin JARs update cleanly</h2>
+<p><img alt="" class="rn-sprite rn-inline-icon" src="../images/releases/2.6.67/microbot-hub.png"/>This is for players who load their own plugin JARs from the local plugins folder. When you replace MyPlugin-1.0.1.jar with MyPlugin-1.0.2.jar, the client now lets go of the old version completely.</p>
+<ul class="rn-iconlist">
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.67/microbot-hub.png"/></span><strong>The new version takes over.</strong> Dropping in a JAR with a new version number in its name replaces the old one instead of being skipped as a duplicate. If the update fails, the deleted old JAR is not brought back, and leftover copies of old JARs are cleaned up at startup.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.67/microbot-hub.png"/></span><strong>No leftover overlays.</strong> When a plugin stops, the overlays it drew are removed with it, so an old version no longer leaves its overlay on the screen after a reload.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.67/microbot-hub.png"/></span><strong>The right version in the Microbot Hub panel.</strong> A local plugin shows the version of the JAR you loaded, and a failed reload is written to client.log so you can see why.</li>
+</ul>
+<h2 id="hub">Hub plugins</h2>
+<ul class="rn-iconlist">
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.67/clue.png"/></span><strong>Clue Solver 1.0.13:</strong> on a cryptic clue the solver had no location for, it failed, picked the same clue up again and failed again, with "New Clue", "Failed" and "Waiting" repeating every second. Now the overlay says "Can't find where this cryptic clue is - solve it yourself, the solver continues with your next clue", and it leaves that clue alone until you hold a different one. A clue whose location only goes missing for a moment, such as Viggora's, is retried for up to 10 ticks first.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.67/cooking.png"/></span><strong>Cooking 1.1.9:</strong> standing at the Catherby bank with raw lobsters and "Use nearest cooking location" on, the script cast Lumbridge Home Teleport, took the canoe to Barbarian Village and cooked on the fire there. The break handler had logged the player out just as the script picked a location, so every distance came back unknown. The script now waits until you are logged in, picks the Catherby range a few tiles away, and logs which location it chose and how far it is.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.67/trollheim.png"/></span><strong>[Dro] Efficient Walker 1.12.74:</strong> only routes through the Troll Stronghold secret door once you have unlocked it in game. Having finished the Troll Stronghold quest is not enough on its own. This is the same rule the client's walker has used since 2.6.66.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.67/farming.png"/></span><strong>Auto Farmer 1.10.42:</strong> a random event that showed up while you were walking between patches, such as the Mime, was noticed but only handled once the farming loop came back, so the walk carried on with the event waiting. The event handler now starts as soon as the event is spotted.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.67/lamp.png"/></span><strong>Auto Farmer XP lamp setting:</strong> the Farming-only XP checkbox is replaced by an XP lamp skill dropdown for random event lamps and Books of knowledge, with all 24 skills and Keep lamp. Keep lamp is the default, so an update never spends a lamp for you. If you had the old checkbox on, pick Farming once. The plugin only counts a lamp as used when it is gone and the chosen skill gained XP.</li>
+</ul>
+<h2 id="launcher">Launcher: proxies from your Microbot plan</h2>
+<ul class="rn-iconlist">
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.67/login.png"/></span><strong>No more copying proxy IPs.</strong> Signed in to the launcher, you see the proxy IPs that come with your Microbot plan in the proxy dropdown and in Manage proxies, marked "from your Microbot plan", after your own proxies. They are also offered when you start a client from the dashboard.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.67/login.png"/></span><strong>The list keeps itself up to date.</strong> It refreshes when you sign in, when you open Manage proxies and every 5 minutes. If a proxy's address changes, the new one replaces it and stays selected. A proxy that is no longer in your plan is removed, unless it is the one you have selected, which stays as a normal proxy so a client never starts without one by surprise. You can rename plan proxies but not remove them, and signing out takes them off the list.</li>
+</ul>
+<h2 id="developers">For script developers</h2>
+<ul>
+<li><code>Rs2Bank.withdrawAndEquip</code>, <code>withdrawXAndEquip</code> and <code>withdrawAllAndEquip(int)</code> wait for and wear the id of the bank row they withdrew, not the saved id. <code>Rs2InventorySetup.loadEquipment</code> and <code>wearEquipment</code> wear the copy that is actually held for non-fuzzy rows.</li>
+<li><code>Rs2UiHelper</code> reads only the active toplevel's side, chat and map containers. A container that covers more than half the viewport is replaced by its visible children, up to 4 levels deep.</li>
+<li><code>handleBankPin()</code> returns <code>true</code> only once the pad has closed and the game confirmed the PIN. Signatures are unchanged, so Hub callers need no change.</li>
+<li><code>transports.tsv</code> has a spade dig into the Brine Rat Cavern and its cave exit, both handled by the existing spade dig executor.</li>
+</ul>
+<h2 id="update">How to update</h2>
+<p><img alt="" class="rn-sprite rn-inline-icon" src="../images/releases/2.6.67/microbot-hub.png"/>Restart Microbot to get client 2.6.67. Plugins you already have update from their row in the Microbot Hub panel, and your settings stay as they are. The plan proxies in the proxy list come with the new launcher version.</p>
+<p class="rn-credit">Game images © Jagex Ltd., via the <a href="https://oldschool.runescape.wiki" rel="noopener" target="_blank">Old School RuneScape Wiki</a>.</p>
+
+<nav class="rn-pager" aria-label="More releases">
+    <a class="rn-pager-prev" href="2.6.60.html"><small>Previous release</small><span>2.6.60</span></a>
+</nav>
+        </article>
+        </div>
+    </div>
+</main>
+
+<footer class="c-footer pt-5">
+    <div class="container">
+        <div class="row justify-content-center align-items-start g-4">
+            <div class="text-center" style="width:20rem">
+                <img src="../microbot/logo.png" class="c-footer--logo" loading="lazy" alt="footer">
+                <div class="c-content-divider mt-3 mb-3"></div>
+                <ul class="d-flex align-items-center justify-content-center gap-4 m-auto text-center">
+                    <li>
+                        <a href="https://discord.gg/zaGrfqFEWE" target="_blank" rel="noreferrer noopener">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24px" viewBox="0 0 71 55"><title>logo
+                                discord</title>
+                                <g fill="none" class="nc-icon-wrapper">
+                                    <g clip-path="url(#clip0)">
+                                        <path d="M60.105 4.898A58.55 58.55 0 0 0 45.653.415a.22.22 0 0 0-.233.11 40.784 40.784 0 0 0-1.8 3.697c-5.456-.817-10.886-.817-16.23 0-.485-1.164-1.201-2.587-1.828-3.697a.228.228 0 0 0-.233-.11 58.386 58.386 0 0 0-14.451 4.483.207.207 0 0 0-.095.082C1.578 18.73-.944 32.144.293 45.39a.244.244 0 0 0 .093.167c6.073 4.46 11.955 7.167 17.729 8.962a.23.23 0 0 0 .249-.082 42.08 42.08 0 0 0 3.627-5.9.225.225 0 0 0-.123-.312 38.772 38.772 0 0 1-5.539-2.64.228.228 0 0 1-.022-.378c.372-.279.744-.569 1.1-.862a.22.22 0 0 1 .23-.03c11.619 5.304 24.198 5.304 35.68 0a.219.219 0 0 1 .233.027c.356.293.728.586 1.103.865a.228.228 0 0 1-.02.378 36.384 36.384 0 0 1-5.54 2.637.227.227 0 0 0-.121.315 47.249 47.249 0 0 0 3.624 5.897.225.225 0 0 0 .249.084c5.801-1.794 11.684-4.502 17.757-8.961a.228.228 0 0 0 .092-.164c1.48-15.315-2.48-28.618-10.497-40.412a.18.18 0 0 0-.093-.084zm-36.38 32.427c-3.497 0-6.38-3.211-6.38-7.156 0-3.944 2.827-7.156 6.38-7.156 3.583 0 6.438 3.24 6.382 7.156 0 3.945-2.827 7.156-6.381 7.156zm23.593 0c-3.498 0-6.38-3.211-6.38-7.156 0-3.944 2.826-7.156 6.38-7.156 3.582 0 6.437 3.24 6.38 7.156 0 3.945-2.798 7.156-6.38 7.156z"
+                                              fill="currentColor"></path>
+                                    </g>
+                                    <defs>
+                                        <clippath id="clip0">
+                                            <path fill="currentColor" d="M0 0h71v55H0z"></path>
+                                        </clippath>
+                                    </defs>
+                                </g>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://github.com/chsami/microbot/releases" target="_blank" rel="noreferrer noopener">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24px" viewBox="0 0 16 16"><title>data
+                                download</title>
+                                <g fill="currentColor" class="nc-icon-wrapper">
+                                    <path d="M14,10a1,1,0,0,0-1,1v2H3V11a1,1,0,0,0-2,0v2a2,2,0,0,0,2,2H13a2,2,0,0,0,2-2V11A1,1,0,0,0,14,10Z"></path>
+                                    <path data-color="color-2"
+                                          d="M7.293,10.707a1,1,0,0,0,1.414,0l4-4a1,1,0,1,0-1.414-1.414L9,7.586V2A1,1,0,0,0,7,2V7.586L4.707,5.293A1,1,0,0,0,3.293,6.707Z"></path>
+                                </g>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="c-footer-cc py-2 mt-5">
+        <div class="container">
+            <p class="text-center c-text-faded mb-0">Microbot © 2026. All Rights Reserved. - <a href="../privacy.html"
+                                                                                                target="_blank">Privacy
+                Policy</a> -
+                <a href="../terms.html"
+                   target="_blank">Terms of service</a></p>
+        </div>
+    </div>
+</footer>
+<script>
+    document.querySelectorAll('.rn-article img, .rn-article video').forEach(function (m) {
+        function hide() {
+            var box = m.closest('.rn-gallery') && m.closest('.rn-gallery').children.length > 1 ? m : (m.closest('figure') || m);
+            box.style.display = 'none';
+        }
+        if (m.tagName === 'IMG' && m.complete && m.naturalWidth === 0 && m.getAttribute('src')) hide();
+        m.addEventListener('error', hide);
+    });
+</script>
+</body>
+</html>

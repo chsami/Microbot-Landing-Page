@@ -1,5 +1,13 @@
 const releases = [
     {
+        date: new Date('11/28/2026'), //MM/dd/YYYY
+        version: '2.6.67',
+        icon: 'images/releases/2.6.67/inventory-setups.png',
+        title: '2.6.67 Release - Inventory setups put your gear on, bank PINs stop before a lockout, and clicks reach the game again',
+        content: "Inventory setups put on the Graceful hood and Boots of lightness saved while worn, scripts click the game scene again when an interface layout plugin stretches the side panel, bank PIN entry waits for the game to accept your PIN and stops after 3 wrong tries, the walker digs into the Brine Rat Cavern and uses a worn Hunter cape for Feldip Hills, your own plugin JARs update cleanly, Hub fixes to Clue Solver, Cooking, Dro Efficient Walker and Auto Farmer, and the launcher lists the proxies from your Microbot plan.",
+        author: 'Microbot Team'
+    },
+    {
         date: new Date('11/20/2026'), //MM/dd/YYYY
         version: '2.6.60',
         icon: 'images/releases/2.6.60/walker.png',

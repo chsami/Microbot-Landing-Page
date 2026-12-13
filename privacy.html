@@ -103,7 +103,7 @@
             <h1>Privacy Policy</h1>
             <p class="rn-tagline">What we collect, why, and how long we keep it</p>
             <div class="rn-meta">
-                <span>Last updated <strong>November 26, 2026</strong></span>
+                <span>Last updated <strong>December 13, 2026</strong></span>
             </div>
             <div class="rn-actions">
                 <a class="c-button" href="terms.html">Terms of Service</a>
@@ -126,6 +126,7 @@
                 <li><a href="#bug-reports">Bug reports</a></li>
                 <li><a href="#cloud">Microbot Cloud accounts</a></li>
                 <li><a href="#linked">Linked clients and launchers</a></li>
+                <li><a href="#assistant">The AI Assistant</a></li>
                 <li><a href="#never">What we never collect</a></li>
                 <li><a href="#legal-basis">Why we may use your data</a></li>
                 <li><a href="#providers">Service providers</a></li>
@@ -150,6 +151,7 @@
                 <li><a href="#bug-reports">Bug reports</a></li>
                 <li><a href="#cloud">Microbot Cloud accounts</a></li>
                 <li><a href="#linked">Linked clients and launchers</a></li>
+                <li><a href="#assistant">The AI Assistant</a></li>
                 <li><a href="#never">What we never collect</a></li>
                 <li><a href="#legal-basis">Why we may use your data</a></li>
                 <li><a href="#providers">Service providers</a></li>
@@ -180,6 +182,7 @@
 <li>Bug reports are only sent when you send one, and you choose what goes in them.</li>
 <li>If you play through a proxy and leave ban reports on, we record the proxy's IP address with a scrambled account ID, to see which proxies get accounts banned. Your home IP address is not recorded this way.</li>
 <li>If you create a Microbot Cloud account and link a client, we store your email address and the in-game status your client reports, so the dashboard can show it to you.</li>
+<li>If you use the AI Assistant with Microbot AI, your question and the game details it reads, including your character name and nearby players' names and chat, are sent to OpenRouter and an AI model provider to answer it. They are not used to train AI models.</li>
 <li>We never receive your Jagex or RuneScape password, bank PIN or authenticator codes.</li>
 <li>We don't sell your data and we don't use it for advertising.</li>
 </ul>
@@ -249,6 +252,25 @@
 <p>A linked launcher sends its name, its version, which linked clients it can start, and the proxies you saved in it. For each proxy it sends the name you gave it, its host and port, and a code made from the full proxy address, which the dashboard uses to tell proxies apart. Proxy usernames and passwords are never sent.</p>
 <p>You can have alerts sent by email or to a Discord webhook that you add. If you add a webhook, we send alert messages to Discord, where Discord's privacy policy applies.</p>
 
+<h2 id="assistant">The AI Assistant</h2>
+<p>The client has an AI Assistant that answers questions about your scripts and your game, such as "Why did my script stop?". It only runs when you ask it something, or when you turn on its automatic checks. Under <strong>Answers with</strong> in its settings you choose who answers:</p>
+<ul>
+<li><strong>Microbot AI</strong>, included with some Microbot Cloud plans. This is the option this section is about.</li>
+<li><strong>Claude Code</strong> or <strong>Codex</strong>, run with your own Anthropic or OpenAI account. Your questions then go from your computer to that company under your own agreement with them, and not to us.</li>
+</ul>
+<p><strong>What Microbot AI sends.</strong> To answer, the AI reads parts of your game through the client. Your question and what it reads are sent from your computer to OpenRouter, which passes them to the company running the AI model (currently Anthropic's Claude, served by Anthropic, Amazon Bedrock or Google Vertex). What it reads can include:</p>
+<ul>
+<li>your character name, world, location, hitpoints, prayer, run energy and what you are doing;</li>
+<li>the script you are running, how long it ran, its steps and why it stopped;</li>
+<li>your skills, inventory, worn equipment and recent game messages;</li>
+<li>what is around your character: NPCs, objects, items on the ground, open dialogues and quest progress, and the names and recent chat of other players nearby.</li>
+</ul>
+<p>Email addresses, passwords, session tokens, proxy details and file paths on your computer are removed before anything is sent. Your Jagex or RuneScape password, bank PIN and authenticator codes are never sent.</p>
+<p><strong>How it is protected.</strong> Each request asks OpenRouter to use only providers that don't use the data to train AI models, and our OpenRouter account blocks providers that do. OpenRouter and the model provider may keep requests for a limited time to run the service and check for abuse, under their own terms.</p>
+<p><strong>What we store.</strong> Your questions and answers don't pass through our servers: the client sends them straight to OpenRouter, and keeps your conversations on your computer. On our side we store, per Microbot Cloud account, the OpenRouter access key your client uses (encrypted) and your monthly AI budget. OpenRouter tells your client how much of the budget is used.</p>
+<p><strong>Other players.</strong> If other players are near you or chat, their in-game names and messages can be part of what the AI reads. We use them only to answer your question, and nothing about them is stored by us.</p>
+<p>You can stop all of this at any time by turning the AI Assistant off, or by choosing Claude Code or Codex instead.</p>
+
 <h2 id="never">What we never collect</h2>
 <ul>
 <li>Your Jagex or RuneScape password, bank PIN or authenticator codes. Accounts you save in the client or launcher stay on your computer.</li>
@@ -259,8 +281,8 @@
 <p>If you are in the European Economic Area or the United Kingdom, the GDPR requires a legal reason for each use of your data. Ours are:</p>
 <ul>
 <li><strong>Your consent:</strong> Google Analytics on this website. You can withdraw consent at any time.</li>
-<li><strong>Providing a service you asked for:</strong> your Microbot Cloud account, linked clients and launchers, alerts, and bug reports you send.</li>
-<li><strong>Legitimate interests:</strong> anonymous client data (update checks, session pings, error reports, freeze logs and install counts), ban reports, script runtime and proxy IP records, dashboard usage counts and server logs. We use these to fix bugs, keep the service running and protect it from abuse, and we've designed them to collect as little as possible.</li>
+<li><strong>Providing a service you asked for:</strong> your Microbot Cloud account, linked clients and launchers, alerts, bug reports you send, and answering your AI Assistant questions with Microbot AI.</li>
+<li><strong>Legitimate interests:</strong> anonymous client data (update checks, session pings, error reports, freeze logs and install counts), ban reports, script runtime and proxy IP records, dashboard usage counts and server logs. We use these to fix bugs, keep the service running and protect it from abuse, and we've designed them to collect as little as possible. We also rely on legitimate interests for the names and chat of other players that the AI Assistant reads, which we use only to answer the question asked and don't store.</li>
 </ul>
 
 <h2 id="providers">Service providers</h2>
@@ -273,6 +295,8 @@
 <li><strong>Cloudflare</strong> (Turnstile): bot protection on Microbot Cloud sign-up and sign-in.</li>
 <li><strong>Resend</strong>: sends account and alert emails.</li>
 <li><strong>Discord</strong>: delivers alerts to a webhook, only if you add one.</li>
+<li><strong>OpenRouter</strong> (United States): passes AI Assistant questions to the AI model, only when you use Microbot AI.</li>
+<li><strong>Anthropic</strong>, <strong>Amazon Web Services</strong> (Bedrock) and <strong>Google</strong> (Vertex AI): run the AI model that answers Microbot AI questions.</li>
 </ul>
 <p>Some of these providers process data outside the European Economic Area, mainly in the United States. When they do, they rely on safeguards recognised under the GDPR, such as the EU-U.S. Data Privacy Framework or the European Commission's Standard Contractual Clauses.</p>
 
@@ -287,6 +311,7 @@
 <li><strong>Bug reports:</strong> screenshots, logs, game state, plugin settings and diagnostics are deleted after 30 days. The description, status and our replies are kept for 180 days.</li>
 <li><strong>Progress samples:</strong> 31 days.</li>
 <li><strong>Alert history:</strong> 30 days.</li>
+<li><strong>AI Assistant:</strong> we keep no questions or answers. Your OpenRouter access key and AI budget are kept while your plan includes the AI Assistant; the key is turned off when it no longer does.</li>
 <li><strong>Dashboard screenshots and remote commands:</strong> 15 minutes. Launcher start requests: 1 hour.</li>
 <li><strong>Dashboard usage counts:</strong> 90 days.</li>
 <li><strong>Web server access logs</strong> (IP address, time, requested address and browser): 14 days.</li>

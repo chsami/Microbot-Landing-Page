@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Microbot 2.6.73 release notes</title>
+    <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Microbot 2.6.73: a snowy Christmas splash screen, the Microbot Cloud panel shows what it shares with your dashboard and follows your theme, your progress report counts finished quests, and two new Hub plugins: GraarDoor-Altar for General Graardor and Edgeville Jewelry &amp; Alch.">
+    <link rel="canonical" href="https://microbot.cloud/releases/2.6.73.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Microbot">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Microbot 2.6.73 release notes">
+    <meta property="og:description" content="Microbot 2.6.73: a snowy Christmas splash screen, the Microbot Cloud panel shows what it shares with your dashboard and follows your theme, your progress report counts finished quests, and two new Hub plugins: GraarDoor-Altar for General Graardor and Edgeville Jewelry &amp; Alch.">
+    <meta property="og:image" content="https://microbot.cloud/images/general/logo.png">
+    <meta property="og:url" content="https://microbot.cloud/releases/2.6.73.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Microbot 2.6.73 release notes">
+    <meta name="twitter:description" content="Microbot 2.6.73: a snowy Christmas splash screen, the Microbot Cloud panel shows what it shares with your dashboard and follows your theme, your progress report counts finished quests, and two new Hub plugins: GraarDoor-Altar for General Graardor and Edgeville Jewelry &amp; Alch.">
+    <meta name="theme-color" content="#0e0e0e">
+    <link rel="stylesheet" href="../microbot/app.min.css" media="all">
+    <link rel="stylesheet" href="../microbot/341e4a57816af3ba440d891ca87450ff_framework.css.c1bcd9467a7eeb9006567801face652d.css" media="all">
+    <link rel="stylesheet" href="../microbot/20446cf2d164adcc029377cb04d43d17_flags.css.be60c469fe9d673f833faaa74a81e375.css" media="all">
+    <link rel="stylesheet" href="../microbot/90eb5adf50a8c640f633d47fd7eb1778_core.css.730a336650d62c3b59570edc9065b630.css" media="all">
+    <link rel="stylesheet" href="../microbot/5a0da001ccc2200dc5625c3f3934497d_core_responsive.css.1d08c9ed37ed1cae43d3985a3b2316ad.css" media="all">
+    <link rel="stylesheet" href="../microbot/releases/releases.css">
+</head>
+<body style="background-color:black !important;" class="rn-page ipsApp ipsApp_front ipsClearfix ipsJS_has ipsApp_noTouch">
+<header class="c-header">
+    <!-- Event Start -->
+    <div class="c-events-block py-2">
+        <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
+            <div></div>
+            <a href="https://discord.gg/zaGrfqFEWE" target="_blank" rel="noreferrer noopener"
+               class="c-events-block__right d-flex flex-row align-items-center">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24px" class="me-2" viewBox="0 0 71 55"><title>logo
+                    discord</title>
+                    <g fill="none" class="nc-icon-wrapper">
+                        <g clip-path="url(#clip0)">
+                            <path d="M60.105 4.898A58.55 58.55 0 0 0 45.653.415a.22.22 0 0 0-.233.11 40.784 40.784 0 0 0-1.8 3.697c-5.456-.817-10.886-.817-16.23 0-.485-1.164-1.201-2.587-1.828-3.697a.228.228 0 0 0-.233-.11 58.386 58.386 0 0 0-14.451 4.483.207.207 0 0 0-.095.082C1.578 18.73-.944 32.144.293 45.39a.244.244 0 0 0 .093.167c6.073 4.46 11.955 7.167 17.729 8.962a.23.23 0 0 0 .249-.082 42.08 42.08 0 0 0 3.627-5.9.225.225 0 0 0-.123-.312 38.772 38.772 0 0 1-5.539-2.64.228.228 0 0 1-.022-.378c.372-.279.744-.569 1.1-.862a.22.22 0 0 1 .23-.03c11.619 5.304 24.198 5.304 35.68 0a.219.219 0 0 1 .233.027c.356.293.728.586 1.103.865a.228.228 0 0 1-.02.378 36.384 36.384 0 0 1-5.54 2.637.227.227 0 0 0-.121.315 47.249 47.249 0 0 0 3.624 5.897.225.225 0 0 0 .249.084c5.801-1.794 11.684-4.502 17.757-8.961a.228.228 0 0 0 .092-.164c1.48-15.315-2.48-28.618-10.497-40.412a.18.18 0 0 0-.093-.084zm-36.38 32.427c-3.497 0-6.38-3.211-6.38-7.156 0-3.944 2.827-7.156 6.38-7.156 3.583 0 6.438 3.24 6.382 7.156 0 3.945-2.827 7.156-6.381 7.156zm23.593 0c-3.498 0-6.38-3.211-6.38-7.156 0-3.944 2.826-7.156 6.38-7.156 3.582 0 6.437 3.24 6.38 7.156 0 3.945-2.798 7.156-6.38 7.156z"
+                                  fill="currentColor"></path>
+                        </g>
+                        <defs>
+                            <clippath id="clip0">
+                                <path fill="currentColor" d="M0 0h71v55H0z"></path>
+                            </clippath>
+                        </defs>
+                    </g>
+                </svg>
+                <p class="mb-0">Join us on Discord</p>
+            </a>
+        </div>
+    </div>
+    <div class="c-border-red mb-2"></div>
+    <!-- Event End -->      <!-- Navigation Start -->
+    <nav class="c-nav navbar navbar-expand-sm py-2" style="flex-wrap:nowrap;justify-content: flex-start">
+        <div class="container align-items-stretch">
+            <a class="navbar-brand me-0 me-lg-3 me-xl-5" href="../index.html">
+                <img src="../microbot/logo.png" class="c-nav__logo" loading="lazy" alt="logo">
+            </a>
+            <div class="p-3 p-xl-0" style="line-height: 2rem;width: 100%;" id="navbarMenu">
+                <ul class="navbar-nav me-auto text-center text-xl-left gap-3 gap-xl-4">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.github.com/chsami/microbot" target="_blank">Github</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://discord.gg/zaGrfqFEWE" target="_blank">Discord</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://chatgpt.com/g/g-LM0fGeeXB-microbot-documentation"
+                           target="_blank">ChatGPT</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../releases.html">Releases</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../plugins.html">Plugins</a>
+                    </li>
+                </ul>
+            </div>
+
+            <ul id="elMobileNav"
+                class="ipsList_inline ipsResponsive_hideDesktop ipsResponsive_block my-auto d-flex gx-2"
+                data-controller="core.front.core.mobileNav" data-default="all">
+
+                <li class="navbar-toggler my-auto py-3 position-relative" data-ipsdrawer=""
+                    data-ipsdrawer-drawerelem="#elMobileDrawer">
+                    <a href="#">
+                        <i class="fa fa-navicon"></i>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <!-- Navigation End -->
+</header>
+
+<main>
+    <section class="rn-hero">
+        <div class="container">
+            <div>
+            <div class="rn-eyebrow">Release notes</div>
+            <h1>Microbot 2.6.73</h1>
+            <p class="rn-tagline">Snow on the splash screen, a Microbot Cloud panel that tells you what it shares, and General Graardor on the Hub</p>
+            <div class="rn-meta">
+                <span><strong>December 8, 2026</strong></span>
+                <span>by Microbot Team</span>
+            </div>
+            <div class="rn-actions">
+                <a class="c-button c-button--primary" href="../index.html">Download Microbot</a>
+                <a class="c-button" href="../releases.html">All releases</a>
+            </div>
+            </div>
+            <div class="rn-hero-art"><img src="../images/releases/2.6.73/christmas-splash.png" alt="The Microbot Christmas splash logo with a Santa hat and holly"></div>
+        </div>
+    </section>
+
+    <div class="rn-shell">
+        <div class="rn-layout">
+        <aside class="rn-toc" aria-label="In this release">
+            <div class="rn-toc-title">In this release</div>
+            <ol>
+                <li><a href="#christmas">Christmas splash screen</a></li>
+                <li><a href="#cloud">Microbot Cloud panel</a></li>
+                <li><a href="#quests">Quests on your dashboard</a></li>
+                <li><a href="#new-plugins">New on the Hub</a></li>
+                <li><a href="#hub-fixes">Hub fixes</a></li>
+                <li><a href="#launcher">Launcher 3.2.41</a></li>
+                <li><a href="#update">How to update</a></li>
+            </ol>
+        </aside>
+        <article class="rn-article">
+            <details class="rn-toc-mobile">
+                <summary>In this release</summary>
+                <ol>
+                <li><a href="#christmas">Christmas splash screen</a></li>
+                <li><a href="#cloud">Microbot Cloud panel</a></li>
+                <li><a href="#quests">Quests on your dashboard</a></li>
+                <li><a href="#new-plugins">New on the Hub</a></li>
+                <li><a href="#hub-fixes">Hub fixes</a></li>
+                <li><a href="#launcher">Launcher 3.2.41</a></li>
+                <li><a href="#update">How to update</a></li>
+                </ol>
+            </details>
+<p class="rn-lede">2.6.73 gets the client ready for December. From 1 to 26 December the splash screen wears a Santa hat, and snow piles up on the logo while Microbot loads. The Microbot Cloud panel now tells you in plain words what it sends to your dashboard, draws in your client theme instead of a light grey block, and on a linked client ban reports go out without a prompt. Your dashboard's progress report also counts the quests you have finished. On the Hub, GraarDoor-Altar kills General Graardor with the door-altar method, Edgeville Jewelry &amp; Alch crafts and alchs amulets for profit, and [Dro] AIO Slayer stops saying it ran out of antifire potions that are sitting in your bank.</p>
+<h2 id="christmas">A Christmas splash screen with snow</h2>
+<p><img alt="" class="rn-sprite rn-inline-icon" src="../images/releases/2.6.73/christmas-cracker.png"/>From 1 to 26 December, the window you see while Microbot starts shows the Christmas logo: a Santa hat on the R stone, snow on top of both stones and holly underneath. Snow falls across the window while the client loads. Near flakes are larger six-armed crystals, and both kinds land on the outline of the logo and on top of the progress bar, where they build up a small pile that slowly melts. On 27 December the normal logo is back.</p>
+<ul class="rn-iconlist">
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.73/christmas-cracker.png"/></span><strong>Crackers to pull.</strong> Every so often a Christmas cracker drops and lands in the snow. Click it and it bursts into confetti with "Bang! Red party hat", and a party hat pops out and falls back down. Click the hat to collect it: "+1 Red party hat". The colour is random, and now and then a hat falls on its own. This is just something to do while the client loads, nothing is added to your account.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.73/red-partyhat.png"/></span><strong>The splash still works the same.</strong> Only clicks on a cracker or a hat are caught. The close button, an error message on the splash and dragging the window work as before, and the snow stops when the splash screen closes.</li>
+</ul>
+<h2 id="cloud">Microbot Cloud panel: what's shared, and your theme</h2>
+<p><img alt="" class="rn-sprite rn-inline-icon" src="../images/releases/2.6.73/cloud.png"/>Microbot Cloud is the panel at the bottom of the Microbot sidebar where you link this client to your Microbot account. Under Bot alerts it now says "Your stats power your dashboard: progress, hiscores, rewards and alerts." Click <strong>What's shared</strong> under that line, or hover it, to see the full list.</p>
+<ul class="rn-iconlist">
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.73/cloud.png"/></span><strong>Sent while this client is linked:</strong> your character name, levels and XP gained; world, position, HP, prayer and run energy; inventory, gear and what your script is doing; the scripts you have installed and their stop and error messages; screenshots when you ask for one on the dashboard; Rewards activity (scripts you start, quests and daily check-ins); and Input Recorder data once Microbot has given you access. Hiscores show a nickname, never your character name.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.73/cloud.png"/></span><strong>Sent linked or not, without your account name:</strong> ban reports and hourly script run time, controlled by the <strong>Ban reports and script runtime</strong> setting.</li>
+</ul>
+<div class="rn-compare">
+<div class="is-before">
+<div class="rn-compare-label">Before</div>
+<p>One of your accounts shows the "account disabled" screen. Even with your client linked to your dashboard, Microbot pops up a prompt asking whether to send a ban report, and nothing is sent until you answer it. Input Recorder's <strong>Upload my input</strong> is off until you find it and tick it.</p>
+</div>
+<div class="is-after">
+<div class="rn-compare-label">2.6.73</div>
+<p>The new default for <strong>Ban reports and script runtime</strong> is "Send if linked, else ask". On a linked client the report goes out without a prompt, the same as Always send. On a client that isn't linked you still get the prompt. <strong>Upload my input</strong> is now ticked by default, and it still uploads nothing until Microbot gives you access and the client is linked.</p>
+</div>
+</div>
+<p>If you already picked Ask me, Always send or Never send, your choice stays. You'll find the setting in the Microbot plugin's settings under General. Reports never include your account name, email or location, only a scrambled ID.</p>
+<p><strong>The panel follows your theme.</strong> The Microbot Cloud panel and its buttons used to be built before the client loaded its look, so on every theme they showed up as a light grey block at the bottom of the dark sidebar. They now draw like the rest of the side panel, in the stock dark colours or in your custom theme's colours. The Rewards panel's background and cards follow a custom theme as well, and on the stock theme they keep the colours they had.</p>
+<h2 id="quests">Your dashboard counts finished quests</h2>
+<p><img alt="" class="rn-sprite rn-inline-icon" src="../images/releases/2.6.73/quest.png"/>On the Progress page of your dashboard, the progress report you can share now fills in <strong>Quests done</strong> next to Combat level and Total level. It shows how many quests and miniquests the account has finished, with a green arrow for the ones finished in that period. Finish Cook's Assistant and Sheep Shearer in a session and the card shows the new total with "▲ 2".</p>
+<ul class="rn-iconlist">
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.73/quest.png"/></span><strong>No false jumps after login.</strong> The client waits until your stats have loaded and only sends a count above 0, so a half-loaded login can't make it look like you finished every quest in one session. It counts again when your quest points change, when you switch accounts, or every 10 minutes for miniquests, which give no quest points.</li>
+</ul>
+<h2 id="new-plugins">New on the Hub</h2>
+<div class="rn-plugin-list">
+<div class="rn-plugin">
+<div class="rn-plugin-name"><span class="rn-plugin-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.73/bandos-chestplate.png"/></span><span>[Syd] GraarDoor-Altar<span class="rn-plugin-version">1.0.0</span></span></div>
+<div class="rn-plugin-body"><p>By Syd. It kills General Graardor solo with the door-altar method: your character runs between the altar and the Big door, only fires when standing on a lane mark, and red-X clicks the altar or door at each end, so Graardor never gets an attack in. You need a 4-tick ranged or magic weapon, such as a bow of faerdhinen, a crystal bow or a magic shortbow. A bowfa on Accurate is switched to Rapid for you, and melee weapons are refused. If the cycle breaks, it turns on Protect from Melee and gets back into the rhythm. Brews are only sipped on ticks where nothing else has to happen.</p>
+<p>It also handles the minions (Steelwill first, then your best blood spell, or a toxic blowpipe or Saradomin godsword special to heal), prays at the Bandos altar between kills and picks up the loot. Pick a Mode: Killcount sweeps the goblins in the Bandos stronghold, Boss fights Graardor, and Killcount &amp; Boss does both. With a Microbot Inventory setup selected it does whole trips: it banks, travels to God Wars with Ghommal's hilt, Trollheim Teleport or a games necklace, prays against the wolves and trolls on the way up, and uses your panic teleport when supplies run out. When you start it, a popup lists anything missing, such as the rope at the God Wars entrance, 70 Strength for the Big door or 40 Prayer. It works in a private instance too, and it's best alone in the room: other players in a public room break the method.</p></div>
+</div>
+<div class="rn-plugin">
+<div class="rn-plugin-name"><span class="rn-plugin-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.73/ruby-amulet.png"/></span><span>[MB] Edgeville Jewelry &amp; Alch<span class="rn-plugin-version">1.0.12</span></span></div>
+<div class="rn-plugin-body"><p>By blakito1248. A free-to-play money maker that trains Crafting and Magic. It buys gold bars, cut gems, balls of wool and nature runes at the Grand Exchange, smelts amulets at the Edgeville furnace 13 at a time, strings them 14 at a time at the Edgeville bank, then high alchs them as notes with a Staff of fire, and goes back to the Grand Exchange to spend the coins on the next batch. With Ruby Amulet (the default, 50 Crafting) each amulet alchs for 1,215 coins.</p>
+<p>It won't pay more for a gem than still leaves your profit target: Low is about 80, Medium about 150 and High about 210 coins per amulet. If a gem offer gets no fills for 10 minutes, it steps down one target at a time. The batch size is worked out from the coins you have, an amulet mould or Staff of fire you don't own is bought for you, and turning off High Alch Finished sells the amulets at the Grand Exchange instead. Sapphire needs 24 Crafting, Emerald 31 and Diamond 70, and alching needs 55 Magic on the standard spellbook. It needs client 2.6.64 or newer.</p></div>
+</div>
+</div>
+<h2 id="hub-fixes">Hub fixes</h2>
+<ul class="rn-iconlist">
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.73/antifire-potion.png"/></span><strong>[Dro] AIO Slayer 1.3.104:</strong> on a dragon task, such as blue dragons, with Antifire potion(4) or Super antifire potion(4) in the bank, the plugin stopped with "Ran out of supplies: dragonfire protection potion". It looked for "Antifire(4)" and "Super antifire(4)", names no item has, so only extended antifires were found. It now uses the in-game names, so all four kinds of antifire potion count.</li>
+</ul>
+<h2 id="launcher">Launcher 3.2.41</h2>
+<p>A new launcher ships alongside this client.</p>
+<ul>
+<li><strong>Your own themes.</strong> The Themes window now shows cards with small previews. Click <strong>+ New theme</strong> to make one from four colours (accent, background, panels and text) on top of Gold, Slate or Classic RuneLite, with a live preview and a warning when text would be hard to read. Your theme colours the launcher and the client. Share it with <strong>Copy code</strong> or <strong>Save as file</strong>, and use <strong>Import theme</strong> to add a friend's code or file. You see a preview before it's saved.</li>
+<li><strong>Christmas in the launcher.</strong> From 1 to 26 December the launcher logo wears a Santa hat, the sidebar gets lights, "Happy Holidays" and a red Play button, and snow settles on Play, Add accounts and Sign in. The built-in landing page gets snow too. Crackers fall now and then and give a party hat when you click them. If your system is set to reduce motion, the snow follows that setting.</li>
+<li><strong>Profiles you create are saved.</strong> Pressing Create in the Profiles screen used to add a row whose Use button was greyed out, and the profile was gone the next time you opened the screen. New profiles are now saved, Use works straight away, and the client sets the profile up the first time you start it. Rename and delete work on these profiles too.</li>
+<li><strong>Remove all accounts in RuneLite mode.</strong> The Microbot in RuneLite card has a <strong>Remove all accounts</strong> link under Log in as. It asks first, then clears the saved accounts so RuneLite stops logging in as them. It won't run while a Jagex login is still open in your browser.</li>
+<li><strong>No false update warnings.</strong> When the launcher couldn't check the newest client version, for example while you were offline, it could show "Client update available" and an outdated-version prompt even with the newest client installed. A failed check now counts as unknown, so there is no banner, and Update Now tells you when it can't check.</li>
+</ul>
+<h2 id="update">How to update</h2>
+<p><img alt="" class="rn-sprite rn-inline-icon" src="../images/releases/2.6.73/microbot-hub.png"/>Restart Microbot to get client 2.6.73. The launcher offers 3.2.41 in its update banner. GraarDoor-Altar and Edgeville Jewelry &amp; Alch are on the Hub from today: search for them in the Microbot Hub panel. [Dro] AIO Slayer updates from its row there. Your settings stay as they are.</p>
+<p class="rn-credit">Game images © Jagex Ltd., via the <a href="https://oldschool.runescape.wiki" rel="noopener" target="_blank">Old School RuneScape Wiki</a>.</p>
+
+<nav class="rn-pager" aria-label="More releases">
+    <a class="rn-pager-prev" href="2.6.68.html"><small>Previous release</small><span>2.6.68</span></a>
+</nav>
+        </article>
+        </div>
+    </div>
+</main>
+
+<footer class="c-footer pt-5">
+    <div class="container">
+        <div class="row justify-content-center align-items-start g-4">
+            <div class="text-center" style="width:20rem">
+                <img src="../microbot/logo.png" class="c-footer--logo" loading="lazy" alt="footer">
+                <div class="c-content-divider mt-3 mb-3"></div>
+                <ul class="d-flex align-items-center justify-content-center gap-4 m-auto text-center">
+                    <li>
+                        <a href="https://discord.gg/zaGrfqFEWE" target="_blank" rel="noreferrer noopener">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24px" viewBox="0 0 71 55"><title>logo
+                                discord</title>
+                                <g fill="none" class="nc-icon-wrapper">
+                                    <g clip-path="url(#clip0)">
+                                        <path d="M60.105 4.898A58.55 58.55 0 0 0 45.653.415a.22.22 0 0 0-.233.11 40.784 40.784 0 0 0-1.8 3.697c-5.456-.817-10.886-.817-16.23 0-.485-1.164-1.201-2.587-1.828-3.697a.228.228 0 0 0-.233-.11 58.386 58.386 0 0 0-14.451 4.483.207.207 0 0 0-.095.082C1.578 18.73-.944 32.144.293 45.39a.244.244 0 0 0 .093.167c6.073 4.46 11.955 7.167 17.729 8.962a.23.23 0 0 0 .249-.082 42.08 42.08 0 0 0 3.627-5.9.225.225 0 0 0-.123-.312 38.772 38.772 0 0 1-5.539-2.64.228.228 0 0 1-.022-.378c.372-.279.744-.569 1.1-.862a.22.22 0 0 1 .23-.03c11.619 5.304 24.198 5.304 35.68 0a.219.219 0 0 1 .233.027c.356.293.728.586 1.103.865a.228.228 0 0 1-.02.378 36.384 36.384 0 0 1-5.54 2.637.227.227 0 0 0-.121.315 47.249 47.249 0 0 0 3.624 5.897.225.225 0 0 0 .249.084c5.801-1.794 11.684-4.502 17.757-8.961a.228.228 0 0 0 .092-.164c1.48-15.315-2.48-28.618-10.497-40.412a.18.18 0 0 0-.093-.084zm-36.38 32.427c-3.497 0-6.38-3.211-6.38-7.156 0-3.944 2.827-7.156 6.38-7.156 3.583 0 6.438 3.24 6.382 7.156 0 3.945-2.827 7.156-6.381 7.156zm23.593 0c-3.498 0-6.38-3.211-6.38-7.156 0-3.944 2.826-7.156 6.38-7.156 3.582 0 6.437 3.24 6.38 7.156 0 3.945-2.798 7.156-6.38 7.156z"
+                                              fill="currentColor"></path>
+                                    </g>
+                                    <defs>
+                                        <clippath id="clip0">
+                                            <path fill="currentColor" d="M0 0h71v55H0z"></path>
+                                        </clippath>
+                                    </defs>
+                                </g>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://github.com/chsami/microbot/releases" target="_blank" rel="noreferrer noopener">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24px" viewBox="0 0 16 16"><title>data
+                                download</title>
+                                <g fill="currentColor" class="nc-icon-wrapper">
+                                    <path d="M14,10a1,1,0,0,0-1,1v2H3V11a1,1,0,0,0-2,0v2a2,2,0,0,0,2,2H13a2,2,0,0,0,2-2V11A1,1,0,0,0,14,10Z"></path>
+                                    <path data-color="color-2"
+                                          d="M7.293,10.707a1,1,0,0,0,1.414,0l4-4a1,1,0,1,0-1.414-1.414L9,7.586V2A1,1,0,0,0,7,2V7.586L4.707,5.293A1,1,0,0,0,3.293,6.707Z"></path>
+                                </g>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="c-footer-cc py-2 mt-5">
+        <div class="container">
+            <p class="text-center c-text-faded mb-0">Microbot © 2026. All Rights Reserved. - <a href="../privacy.html"
+                                                                                                target="_blank">Privacy
+                Policy</a> -
+                <a href="../terms.html"
+                   target="_blank">Terms of service</a></p>
+        </div>
+    </div>
+</footer>
+<script>
+    document.querySelectorAll('.rn-article img, .rn-article video').forEach(function (m) {
+        function hide() {
+            var box = m.closest('.rn-gallery') && m.closest('.rn-gallery').children.length > 1 ? m : (m.closest('figure') || m);
+            box.style.display = 'none';
+        }
+        if (m.tagName === 'IMG' && m.complete && m.naturalWidth === 0 && m.getAttribute('src')) hide();
+        m.addEventListener('error', hide);
+    });
+</script>
+</body>
+</html>

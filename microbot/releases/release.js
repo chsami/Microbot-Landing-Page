@@ -1,5 +1,13 @@
 const releases = [
     {
+        date: new Date('12/08/2026'), //MM/dd/YYYY
+        version: '2.6.73',
+        icon: 'images/releases/2.6.73/christmas-cracker.png',
+        title: '2.6.73 Release - Snow on the splash screen, a Microbot Cloud panel that tells you what it shares, and General Graardor on the Hub',
+        content: "From 1 to 26 December the splash screen gets a Santa hat, falling snow and crackers to click, the Microbot Cloud panel lists what it sends to your dashboard and follows your client theme, linked clients send ban reports without asking, your dashboard's progress report counts finished quests, and two new Hub plugins: GraarDoor-Altar for General Graardor and Edgeville Jewelry & Alch, plus an antifire fix for [Dro] AIO Slayer.",
+        author: 'Microbot Team'
+    },
+    {
         date: new Date('11/29/2026'), //MM/dd/YYYY
         version: '2.6.68',
         icon: 'images/releases/2.6.68/quest.png',

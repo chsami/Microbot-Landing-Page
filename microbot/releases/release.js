@@ -1,5 +1,13 @@
 const releases = [
     {
+        date: new Date('12/24/2026'), //MM/dd/YYYY
+        version: '2.6.80',
+        icon: 'images/releases/2.6.80/guardian-essence.png',
+        title: '2.6.80 Release - Antiban waits while you mine, Tutorial Island gets an Assist mode, and fixes for 5 more Hub plugins',
+        content: "Universal Antiban no longer pauses your script while it is still mining, which could leave Guardians of the Rift stuck at the large remains. On the Hub, Tutorial Island's new Assist mode helps you play it yourself, Tempoross loads the cannon again in solo games, Moons of Peril goes back for your grave, plus fixes for [Dro] AIO Slayer, Barrows and GiantsFoundry. Also covers fixes from 2.6.75.",
+        author: 'Microbot Team'
+    },
+    {
         date: new Date('12/23/2026'), //MM/dd/YYYY
         version: '2.6.79',
         icon: 'images/releases/2.6.79/sailing.png',

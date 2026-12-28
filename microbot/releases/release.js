@@ -1,5 +1,13 @@
 const releases = [
     {
+        date: new Date('12/27/2026'), //MM/dd/YYYY
+        version: '2.6.81',
+        icon: 'images/releases/2.6.81/quest.png',
+        title: '2.6.81 Release - Quest Helper picks locks and uses safe spots, the walker gets a new map, and AIO Fighter finishes its bank trips',
+        content: "Quest Helper uses Pick-lock on locked objects and fights from the safe spots a quest step names, the walker's map matches the game as of December 23, and AIO Fighter no longer turns back on its way to the bank. Hub fixes to Vorkath, Moons of Peril, Rogues' Den, Herb runner, Auto Smelting, Ensouled Heads, AIO Camdozaal and more, plus two new plugins: Emir's Arena and [Dro] Script Maker.",
+        author: 'Microbot Team'
+    },
+    {
         date: new Date('12/24/2026'), //MM/dd/YYYY
         version: '2.6.80',
         icon: 'images/releases/2.6.80/guardian-essence.png',

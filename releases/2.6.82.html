@@ -5,18 +5,18 @@
     <title>Microbot 2.6.82 release notes</title>
     <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Microbot 2.6.82: your auto run and stamina settings stay the way you set them, Quest Helper gets past &quot;this or that&quot; items, the Fossil Island rowboats are fixed, and updates to 29 Hub plugins.">
+    <meta name="description" content="Microbot 2.6.82: your auto run and stamina settings stay the way you set them, Quest Helper gets past &quot;this or that&quot; items, the Fossil Island rowboats are fixed, and updates to 30 Hub plugins, including Barrows, NPC Tanner and Fletcher.">
     <link rel="canonical" href="https://microbot.cloud/releases/2.6.82.html">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Microbot">
     <meta property="og:locale" content="en_US">
     <meta property="og:title" content="Microbot 2.6.82 release notes">
-    <meta property="og:description" content="Microbot 2.6.82: your auto run and stamina settings stay the way you set them, Quest Helper gets past &quot;this or that&quot; items, the Fossil Island rowboats are fixed, and updates to 29 Hub plugins.">
+    <meta property="og:description" content="Microbot 2.6.82: your auto run and stamina settings stay the way you set them, Quest Helper gets past &quot;this or that&quot; items, the Fossil Island rowboats are fixed, and updates to 30 Hub plugins, including Barrows, NPC Tanner and Fletcher.">
     <meta property="og:image" content="https://microbot.cloud/images/general/logo.png">
     <meta property="og:url" content="https://microbot.cloud/releases/2.6.82.html">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Microbot 2.6.82 release notes">
-    <meta name="twitter:description" content="Microbot 2.6.82: your auto run and stamina settings stay the way you set them, Quest Helper gets past &quot;this or that&quot; items, the Fossil Island rowboats are fixed, and updates to 29 Hub plugins.">
+    <meta name="twitter:description" content="Microbot 2.6.82: your auto run and stamina settings stay the way you set them, Quest Helper gets past &quot;this or that&quot; items, the Fossil Island rowboats are fixed, and updates to 30 Hub plugins, including Barrows, NPC Tanner and Fletcher.">
     <meta name="theme-color" content="#0e0e0e">
     <link rel="stylesheet" href="../microbot/app.min.css" media="all">
     <link rel="stylesheet" href="../microbot/341e4a57816af3ba440d891ca87450ff_framework.css.c1bcd9467a7eeb9006567801face652d.css" media="all">
@@ -104,7 +104,7 @@
             <div>
             <div class="rn-eyebrow">Release notes</div>
             <h1>Microbot 2.6.82</h1>
-            <p class="rn-tagline">Your auto run setting stays put, Quest Helper gets past “this or that” items, and 29 Hub plugins get updates</p>
+            <p class="rn-tagline">Your auto run setting stays put, Quest Helper gets past “this or that” items, and 30 Hub plugins get updates</p>
             <div class="rn-meta">
                 <span><strong>January 1, 2027</strong></span>
                 <span>by Microbot Team</span>
@@ -126,6 +126,7 @@
                 <li><a href="#settings">Auto run and stamina</a></li>
                 <li><a href="#quest">Quest Helper</a></li>
                 <li><a href="#client">More client fixes</a></li>
+                <li><a href="#hub">Latest Hub update</a></li>
                 <li><a href="#dro">Script Maker and Recorder</a></li>
                 <li><a href="#money">Skilling fixes</a></li>
                 <li><a href="#combat">Combat fixes</a></li>
@@ -140,6 +141,7 @@
                 <li><a href="#settings">Auto run and stamina</a></li>
                 <li><a href="#quest">Quest Helper</a></li>
                 <li><a href="#client">More client fixes</a></li>
+                <li><a href="#hub">Latest Hub update</a></li>
                 <li><a href="#dro">Script Maker and Recorder</a></li>
                 <li><a href="#money">Skilling fixes</a></li>
                 <li><a href="#combat">Combat fixes</a></li>
@@ -147,7 +149,7 @@
                 <li><a href="#update">How to update</a></li>
                 </ol>
             </details>
-<p class="rn-lede">2.6.82 is another round of fixes. The client keeps the auto run and stamina settings you chose, and Quest Helper no longer gets stuck at the bank when a quest accepts one item or another. This page also covers the Hub updates of December 31 and January 1, with changes to 29 plugins.</p>
+<p class="rn-lede">2.6.82 is another round of fixes. The client keeps the auto run and stamina settings you chose, and Quest Helper no longer gets stuck at the bank when a quest accepts one item or another. This page also covers the Hub updates of December 31 and January 1, with changes to 30 plugins. The newest one came later on January 1: <a href="#hub">Barrows, NPC Tanner and Fletcher</a>.</p>
 <h2 id="settings">Auto run and stamina stay the way you set them</h2>
 <div class="rn-compare">
 <div class="is-before">
@@ -172,6 +174,13 @@
 <li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/attack.png"/></span><strong>Tumeken’s Shadow.</strong> With Animation Smoothing on, the staff no longer spins when a female character casts.</li>
 <li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/christmas-cracker.png"/></span><strong>Rewards.</strong> The community quest is gone, and Prisms are now called Ichor everywhere in the panel.</li>
 <li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/antiban.png"/></span><strong>Antiban panel.</strong> It no longer fails to refresh when a script leaves the activity intensity empty.</li>
+</ul>
+<h2 id="hub">Latest Hub update: Barrows, NPC Tanner and Fletcher</h2>
+<p>These three plugins were updated later on January 1. If you already have client 2.6.82, you only need to update the plugins.</p>
+<ul class="rn-iconlist">
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/barrows.png"/></span><strong>Barrows 2.5.33:</strong> turns on Protect from Melee when a skeleton or another tunnel monster attacks you, and turns it off again afterwards. You need 43 Prayer for this. It also uses spare prayer restores in the tunnels, but keeps your <strong>Min Prayer Restore</strong> for the brothers. If you bring 8 prayer potions and the minimum is 4, it can use up to 4 of them on tunnel monsters. This also works with <strong>Aim for 86+% rewards potential</strong> off, so you may use more potions per run than before.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/microbot-hub.png"/></span><strong>NPC Tanner 2.0.4:</strong> trades Ellis in Al Kharid as soon as he is in range. Before, it could run past the entrance and circle outside the building first, which wasted run energy. This version needs client 2.6.16 or newer.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/fletching.png"/></span><strong>Fletcher 1.7.2:</strong> you can change <strong>Mode</strong> while the script is running. If you switched from Cutting to Stringing before, it kept cutting logs until you restarted the script. Now it finishes the current inventory, deposits everything on the next bank trip and starts stringing.</li>
 </ul>
 <h2 id="dro">[Dro] Script Maker and Recorder</h2>
 <p><img alt="" class="rn-sprite rn-inline-icon" src="../images/releases/2.6.82/settings.png"/>You can now tell Script Maker in plain English what your script should do. Type something like “only kill cows, loot cowhides, eat lobster below 60%” in <strong>Instructions</strong> and click <strong>Preview Plan</strong> to see what it makes of it. Then click <strong>Build &amp; Sideload</strong>.</p>

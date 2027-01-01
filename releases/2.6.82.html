@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Microbot 2.6.82 release notes</title>
+    <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Microbot 2.6.82: your auto run and stamina settings stay the way you set them, Quest Helper gets past &quot;this or that&quot; items, the Fossil Island rowboats are fixed, and updates to 29 Hub plugins.">
+    <link rel="canonical" href="https://microbot.cloud/releases/2.6.82.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Microbot">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Microbot 2.6.82 release notes">
+    <meta property="og:description" content="Microbot 2.6.82: your auto run and stamina settings stay the way you set them, Quest Helper gets past &quot;this or that&quot; items, the Fossil Island rowboats are fixed, and updates to 29 Hub plugins.">
+    <meta property="og:image" content="https://microbot.cloud/images/general/logo.png">
+    <meta property="og:url" content="https://microbot.cloud/releases/2.6.82.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Microbot 2.6.82 release notes">
+    <meta name="twitter:description" content="Microbot 2.6.82: your auto run and stamina settings stay the way you set them, Quest Helper gets past &quot;this or that&quot; items, the Fossil Island rowboats are fixed, and updates to 29 Hub plugins.">
+    <meta name="theme-color" content="#0e0e0e">
+    <link rel="stylesheet" href="../microbot/app.min.css" media="all">
+    <link rel="stylesheet" href="../microbot/341e4a57816af3ba440d891ca87450ff_framework.css.c1bcd9467a7eeb9006567801face652d.css" media="all">
+    <link rel="stylesheet" href="../microbot/20446cf2d164adcc029377cb04d43d17_flags.css.be60c469fe9d673f833faaa74a81e375.css" media="all">
+    <link rel="stylesheet" href="../microbot/90eb5adf50a8c640f633d47fd7eb1778_core.css.730a336650d62c3b59570edc9065b630.css" media="all">
+    <link rel="stylesheet" href="../microbot/5a0da001ccc2200dc5625c3f3934497d_core_responsive.css.1d08c9ed37ed1cae43d3985a3b2316ad.css" media="all">
+    <link rel="stylesheet" href="../microbot/releases/releases.css">
+</head>
+<body style="background-color:black !important;" class="rn-page ipsApp ipsApp_front ipsClearfix ipsJS_has ipsApp_noTouch">
+<header class="c-header">
+    <!-- Event Start -->
+    <div class="c-events-block py-2">
+        <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
+            <div></div>
+            <a href="https://discord.gg/zaGrfqFEWE" target="_blank" rel="noreferrer noopener"
+               class="c-events-block__right d-flex flex-row align-items-center">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24px" class="me-2" viewBox="0 0 71 55"><title>logo
+                    discord</title>
+                    <g fill="none" class="nc-icon-wrapper">
+                        <g clip-path="url(#clip0)">
+                            <path d="M60.105 4.898A58.55 58.55 0 0 0 45.653.415a.22.22 0 0 0-.233.11 40.784 40.784 0 0 0-1.8 3.697c-5.456-.817-10.886-.817-16.23 0-.485-1.164-1.201-2.587-1.828-3.697a.228.228 0 0 0-.233-.11 58.386 58.386 0 0 0-14.451 4.483.207.207 0 0 0-.095.082C1.578 18.73-.944 32.144.293 45.39a.244.244 0 0 0 .093.167c6.073 4.46 11.955 7.167 17.729 8.962a.23.23 0 0 0 .249-.082 42.08 42.08 0 0 0 3.627-5.9.225.225 0 0 0-.123-.312 38.772 38.772 0 0 1-5.539-2.64.228.228 0 0 1-.022-.378c.372-.279.744-.569 1.1-.862a.22.22 0 0 1 .23-.03c11.619 5.304 24.198 5.304 35.68 0a.219.219 0 0 1 .233.027c.356.293.728.586 1.103.865a.228.228 0 0 1-.02.378 36.384 36.384 0 0 1-5.54 2.637.227.227 0 0 0-.121.315 47.249 47.249 0 0 0 3.624 5.897.225.225 0 0 0 .249.084c5.801-1.794 11.684-4.502 17.757-8.961a.228.228 0 0 0 .092-.164c1.48-15.315-2.48-28.618-10.497-40.412a.18.18 0 0 0-.093-.084zm-36.38 32.427c-3.497 0-6.38-3.211-6.38-7.156 0-3.944 2.827-7.156 6.38-7.156 3.583 0 6.438 3.24 6.382 7.156 0 3.945-2.827 7.156-6.381 7.156zm23.593 0c-3.498 0-6.38-3.211-6.38-7.156 0-3.944 2.826-7.156 6.38-7.156 3.582 0 6.437 3.24 6.38 7.156 0 3.945-2.798 7.156-6.38 7.156z"
+                                  fill="currentColor"></path>
+                        </g>
+                        <defs>
+                            <clippath id="clip0">
+                                <path fill="currentColor" d="M0 0h71v55H0z"></path>
+                            </clippath>
+                        </defs>
+                    </g>
+                </svg>
+                <p class="mb-0">Join us on Discord</p>
+            </a>
+        </div>
+    </div>
+    <div class="c-border-red mb-2"></div>
+    <!-- Event End -->      <!-- Navigation Start -->
+    <nav class="c-nav navbar navbar-expand-sm py-2" style="flex-wrap:nowrap;justify-content: flex-start">
+        <div class="container align-items-stretch">
+            <a class="navbar-brand me-0 me-lg-3 me-xl-5" href="../index.html">
+                <img src="../microbot/logo.png" class="c-nav__logo" loading="lazy" alt="logo">
+            </a>
+            <div class="p-3 p-xl-0" style="line-height: 2rem;width: 100%;" id="navbarMenu">
+                <ul class="navbar-nav me-auto text-center text-xl-left gap-3 gap-xl-4">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.github.com/chsami/microbot" target="_blank">Github</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://discord.gg/zaGrfqFEWE" target="_blank">Discord</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://chatgpt.com/g/g-LM0fGeeXB-microbot-documentation"
+                           target="_blank">ChatGPT</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../releases.html">Releases</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../plugins.html">Plugins</a>
+                    </li>
+                </ul>
+            </div>
+
+            <ul id="elMobileNav"
+                class="ipsList_inline ipsResponsive_hideDesktop ipsResponsive_block my-auto d-flex gx-2"
+                data-controller="core.front.core.mobileNav" data-default="all">
+
+                <li class="navbar-toggler my-auto py-3 position-relative" data-ipsdrawer=""
+                    data-ipsdrawer-drawerelem="#elMobileDrawer">
+                    <a href="#">
+                        <i class="fa fa-navicon"></i>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <!-- Navigation End -->
+</header>
+
+<main>
+    <section class="rn-hero">
+        <div class="container">
+            <div>
+            <div class="rn-eyebrow">Release notes</div>
+            <h1>Microbot 2.6.82</h1>
+            <p class="rn-tagline">Your auto run setting stays put, Quest Helper gets past “this or that” items, and 29 Hub plugins get updates</p>
+            <div class="rn-meta">
+                <span><strong>January 1, 2027</strong></span>
+                <span>by Microbot Team</span>
+            </div>
+            <div class="rn-actions">
+                <a class="c-button c-button--primary" href="../index.html">Download Microbot</a>
+                <a class="c-button" href="../releases.html">All releases</a>
+            </div>
+            </div>
+            <div class="rn-hero-art"><img class="rn-sprite" src="../images/releases/2.6.82/quest.png" alt=""></div>
+        </div>
+    </section>
+
+    <div class="rn-shell">
+        <div class="rn-layout">
+        <aside class="rn-toc" aria-label="In this release">
+            <div class="rn-toc-title">In this release</div>
+            <ol>
+                <li><a href="#settings">Auto run and stamina</a></li>
+                <li><a href="#quest">Quest Helper</a></li>
+                <li><a href="#client">More client fixes</a></li>
+                <li><a href="#dro">Script Maker and Recorder</a></li>
+                <li><a href="#money">Skilling fixes</a></li>
+                <li><a href="#combat">Combat fixes</a></li>
+                <li><a href="#more">More Hub fixes</a></li>
+                <li><a href="#update">How to update</a></li>
+            </ol>
+        </aside>
+        <article class="rn-article">
+            <details class="rn-toc-mobile">
+                <summary>In this release</summary>
+                <ol>
+                <li><a href="#settings">Auto run and stamina</a></li>
+                <li><a href="#quest">Quest Helper</a></li>
+                <li><a href="#client">More client fixes</a></li>
+                <li><a href="#dro">Script Maker and Recorder</a></li>
+                <li><a href="#money">Skilling fixes</a></li>
+                <li><a href="#combat">Combat fixes</a></li>
+                <li><a href="#more">More Hub fixes</a></li>
+                <li><a href="#update">How to update</a></li>
+                </ol>
+            </details>
+<p class="rn-lede">2.6.82 is another round of fixes. The client keeps the auto run and stamina settings you chose, and Quest Helper no longer gets stuck at the bank when a quest accepts one item or another. This page also covers the Hub updates of December 31 and January 1, with changes to 29 plugins.</p>
+<h2 id="settings">Auto run and stamina stay the way you set them</h2>
+<div class="rn-compare">
+<div class="is-before">
+<div class="rn-compare-label">Before</div>
+<p>A script that turned <strong>Enable auto run</strong> or <strong>Use stamina potions</strong> on or off also changed your own saved setting. It was still changed after a restart.</p>
+</div>
+<div class="is-after">
+<div class="rn-compare-label">Now</div>
+<p>A script can still change them while it runs, but your own choice is kept. It applies again once no script is running.</p>
+</div>
+</div>
+<p><img alt="" class="rn-sprite rn-inline-icon" src="../images/releases/2.6.82/energy-potion.png"/>If a script had already changed one of these settings, set it once more after you update.</p>
+<h2 id="quest">Quest Helper gets past “this or that” items</h2>
+<p><img alt="" class="rn-sprite rn-inline-icon" src="../images/releases/2.6.82/quest.png"/>Some quests accept one item or another. In Aid of the Myreque, for example, needs 10 raw mackerel or 10 snails. Quest Helper opened the bank for such an item, said it was missing, closed the bank and started over. It now picks one: first what you carry, then what is in your bank, then what it can buy on the Grand Exchange.</p>
+<p>In Aid of the Myreque chooses the food for you, and that choice is only known when you fill the crate. Quest Helper may fetch mackerel first and still need snails later.</p>
+<h2 id="client">More client fixes</h2>
+<ul class="rn-iconlist">
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/ship.png"/></span><strong>Fossil Island rowboats.</strong> The walker got stuck on the boat menu when it wanted to go to the north of the island, and could end up on the mainland. It now picks the destination from the boat’s own menu. If it can’t, it tells you which one to choose.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/coins.png"/></span><strong>Loot untradables.</strong> Noted items that you can sell on the Grand Exchange, such as noted pure essence, no longer count as untradable. To keep picking them up, add the item to your loot list or lower your minimum loot price.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/pause.png"/></span><strong>“Paused for your input”.</strong> This notice was hidden behind the world map. It now shows on top of it. If you had moved the notice, drag it to your spot once more.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/microbot-hub.png"/></span><strong>A log file per account.</strong> If you run several clients, each one now writes to its own file once you are logged in, such as <code>client-Zezima.log</code>. The file name contains your account name, so keep that in mind when you share one.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/attack.png"/></span><strong>Tumeken’s Shadow.</strong> With Animation Smoothing on, the staff no longer spins when a female character casts.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/christmas-cracker.png"/></span><strong>Rewards.</strong> The community quest is gone, and Prisms are now called Ichor everywhere in the panel.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/antiban.png"/></span><strong>Antiban panel.</strong> It no longer fails to refresh when a script leaves the activity intensity empty.</li>
+</ul>
+<h2 id="dro">[Dro] Script Maker and Recorder</h2>
+<p><img alt="" class="rn-sprite rn-inline-icon" src="../images/releases/2.6.82/settings.png"/>You can now tell Script Maker in plain English what your script should do. Type something like “only kill cows, loot cowhides, eat lobster below 60%” in <strong>Instructions</strong> and click <strong>Preview Plan</strong> to see what it makes of it. Then click <strong>Build &amp; Sideload</strong>.</p>
+<p>The settings are shorter, because food, loot and banking are filled in from your recording. The buttons in the settings also work while the plugins are turned off. The Recorder is now version 1.3.7.</p>
+<h2 id="money">Skilling fixes</h2>
+<ul class="rn-iconlist">
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/pay-dirt.png"/></span><strong>MotherlodeMine 1.9.18:</strong> the plugin emptied the sack too early, for example at 84 of 108. It now mines a smaller last load and fills the sack first.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/pay-dirt.png"/></span><strong>[irk] Motherlode Mine 1.0.4:</strong> when only part of your pay-dirt fitted in the sack, the plugin went back to mining with the rest. It now empties the sack.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/woodcutting.png"/></span><strong>Auto Woodcutting 1.8.22:</strong> only joins forestry events within 15 tiles, so it no longer leaves your trees for one further away. It also fletches blisterwood logs into stakes.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/sailing.png"/></span><strong>Sailing 2.2.69:</strong> in the Tempor Tantrum Marlin trial, the boat kept circling for a supply crate you already had. It now sails on. Salvage taken from the cargo hold is sorted at the salvaging station.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/fishing.png"/></span><strong>Karambwan fisher 1.2.5:</strong> clicks the fishing spot again instead of standing still at the fairy ring.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/fishing.png"/></span><strong>Tutorial Island 1.4.3 and AIO Camdozaal 1.0.4:</strong> click their fishing spots again.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/grimy-ranarr.png"/></span><strong>Auto Mixology 1.2.0:</strong> can clean grimy herbs when the clean ones run out. Turn on <strong>Clean the herbs if out of clean herbs</strong> to use it.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/blood-rune.png"/></span><strong>Frosty Rc 1.1.8:</strong> no longer waits in your house forever when the fairy ring has no last destination to click. For blood runes, equip a Dramen or Lunar staff unless you have completed the Lumbridge elite diary. Without one it stops and tells you.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/magic.png"/></span><strong>MTA 1.1.16:</strong> runes you carry now count, so it no longer stops with “Out of runes” because you have no staff. It also goes back to Bones to Peaches after a failed check.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/magic.png"/></span><strong>Ensouled Heads 1.0.6:</strong> when there is no room to reanimate a head, it moves to another tile near the altar.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/mining.png"/></span><strong>ShootingStar 1.4.16:</strong> drops a star it can’t reach and goes for another one.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/hunter.png"/></span><strong>Butterfly Catcher 1.0.2:</strong> skips a moth it can’t reach for 30 seconds and tries the next one.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/microbot-hub.png"/></span><strong>NPC Tanner 2.0.3:</strong> carries on without run energy potions when your bank has none.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/microbot-hub.png"/></span><strong>Museum Cleaner 1.0.7:</strong> checks that you have the full archaeology kit, and tells you why when it stops.</li>
+</ul>
+<h2 id="combat">Combat fixes</h2>
+<ul class="rn-iconlist">
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/fire-cape.png"/></span><strong>[Dro] Firecape 0.3.91:</strong> at Jad, it moves away from healers it has already tagged while it waits to tag the next one.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/zulrah.png"/></span><strong>[Dro] Zulrah 1.10.24:</strong> after a death it paid the reclaim fee but left your items behind. It now takes them too.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/barrows.png"/></span><strong>Barrows 2.5.32:</strong> no longer stops for monsters behind a closed door in the tunnels. It walks through the door first.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/piety.png"/></span><strong>QoL 1.8.23, Slayer 1.1.15 and [Dro] AIO Slayer 1.3.109:</strong> no longer keep clicking Piety or Chivalry when you haven’t unlocked them. They use the best prayers you do have.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/prayer.png"/></span><strong>Delve Prayer Helper 1.0.4:</strong> a lost click could block prayer switches for up to ten seconds. It now clicks again after two game ticks.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/skull.png"/></span><strong>Revenant Killer 2.0.18:</strong> no longer fails when the knight dies or disappears while the plugin is kiting it.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/big-bones.png"/></span><strong>Blue Dragons 1.2.2:</strong> no longer runs into an error at the safe spot while the game is loading your character.</li>
+</ul>
+<h2 id="more">More Hub fixes</h2>
+<ul class="rn-iconlist">
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/agility.png"/></span><strong>MM Caves 1.0.5:</strong> crosses the gap, rope swing, vine and log balance of Hole 2 by itself.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/fishing.png"/></span><strong>Flippers Chaser 1.0.3:</strong> throws the fishing explosive on the Ominous Fishing Spot again, and tells you why when it stops.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.82/microbot-hub.png"/></span><strong>AIO AIO 1.1.3:</strong> a replay now waits at its current step while the game is loading, you are logged out or the script is paused. Before, it skipped steps or started over.</li>
+</ul>
+<h2 id="update">How to update</h2>
+<p><img alt="" class="rn-sprite rn-inline-icon" src="../images/releases/2.6.82/microbot-hub.png"/>Restart Microbot to get client 2.6.82. Then open the Microbot Hub panel and update the plugins you use from their rows.</p>
+<p class="rn-credit">Game images © Jagex Ltd., via the <a href="https://oldschool.runescape.wiki" rel="noopener" target="_blank">Old School RuneScape Wiki</a>.</p>
+
+<nav class="rn-pager" aria-label="More releases">
+    <a class="rn-pager-prev" href="2.6.81.html"><small>Previous release</small><span>2.6.81</span></a>
+</nav>
+        </article>
+        </div>
+    </div>
+</main>
+
+<footer class="c-footer pt-5">
+    <div class="container">
+        <div class="row justify-content-center align-items-start g-4">
+            <div class="text-center" style="width:20rem">
+                <img src="../microbot/logo.png" class="c-footer--logo" loading="lazy" alt="footer">
+                <div class="c-content-divider mt-3 mb-3"></div>
+                <ul class="d-flex align-items-center justify-content-center gap-4 m-auto text-center">
+                    <li>
+                        <a href="https://discord.gg/zaGrfqFEWE" target="_blank" rel="noreferrer noopener">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24px" viewBox="0 0 71 55"><title>logo
+                                discord</title>
+                                <g fill="none" class="nc-icon-wrapper">
+                                    <g clip-path="url(#clip0)">
+                                        <path d="M60.105 4.898A58.55 58.55 0 0 0 45.653.415a.22.22 0 0 0-.233.11 40.784 40.784 0 0 0-1.8 3.697c-5.456-.817-10.886-.817-16.23 0-.485-1.164-1.201-2.587-1.828-3.697a.228.228 0 0 0-.233-.11 58.386 58.386 0 0 0-14.451 4.483.207.207 0 0 0-.095.082C1.578 18.73-.944 32.144.293 45.39a.244.244 0 0 0 .093.167c6.073 4.46 11.955 7.167 17.729 8.962a.23.23 0 0 0 .249-.082 42.08 42.08 0 0 0 3.627-5.9.225.225 0 0 0-.123-.312 38.772 38.772 0 0 1-5.539-2.64.228.228 0 0 1-.022-.378c.372-.279.744-.569 1.1-.862a.22.22 0 0 1 .23-.03c11.619 5.304 24.198 5.304 35.68 0a.219.219 0 0 1 .233.027c.356.293.728.586 1.103.865a.228.228 0 0 1-.02.378 36.384 36.384 0 0 1-5.54 2.637.227.227 0 0 0-.121.315 47.249 47.249 0 0 0 3.624 5.897.225.225 0 0 0 .249.084c5.801-1.794 11.684-4.502 17.757-8.961a.228.228 0 0 0 .092-.164c1.48-15.315-2.48-28.618-10.497-40.412a.18.18 0 0 0-.093-.084zm-36.38 32.427c-3.497 0-6.38-3.211-6.38-7.156 0-3.944 2.827-7.156 6.38-7.156 3.583 0 6.438 3.24 6.382 7.156 0 3.945-2.827 7.156-6.381 7.156zm23.593 0c-3.498 0-6.38-3.211-6.38-7.156 0-3.944 2.826-7.156 6.38-7.156 3.582 0 6.437 3.24 6.38 7.156 0 3.945-2.798 7.156-6.38 7.156z"
+                                              fill="currentColor"></path>
+                                    </g>
+                                    <defs>
+                                        <clippath id="clip0">
+                                            <path fill="currentColor" d="M0 0h71v55H0z"></path>
+                                        </clippath>
+                                    </defs>
+                                </g>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://github.com/chsami/microbot/releases" target="_blank" rel="noreferrer noopener">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24px" viewBox="0 0 16 16"><title>data
+                                download</title>
+                                <g fill="currentColor" class="nc-icon-wrapper">
+                                    <path d="M14,10a1,1,0,0,0-1,1v2H3V11a1,1,0,0,0-2,0v2a2,2,0,0,0,2,2H13a2,2,0,0,0,2-2V11A1,1,0,0,0,14,10Z"></path>
+                                    <path data-color="color-2"
+                                          d="M7.293,10.707a1,1,0,0,0,1.414,0l4-4a1,1,0,1,0-1.414-1.414L9,7.586V2A1,1,0,0,0,7,2V7.586L4.707,5.293A1,1,0,0,0,3.293,6.707Z"></path>
+                                </g>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="c-footer-cc py-2 mt-5">
+        <div class="container">
+            <p class="text-center c-text-faded mb-0">Microbot © 2026. All Rights Reserved. - <a href="../privacy.html"
+                                                                                                target="_blank">Privacy
+                Policy</a> -
+                <a href="../terms.html"
+                   target="_blank">Terms of service</a></p>
+        </div>
+    </div>
+</footer>
+<script>
+    document.querySelectorAll('.rn-article img, .rn-article video').forEach(function (m) {
+        function hide() {
+            var box = m.closest('.rn-gallery') && m.closest('.rn-gallery').children.length > 1 ? m : (m.closest('figure') || m);
+            box.style.display = 'none';
+        }
+        if (m.tagName === 'IMG' && m.complete && m.naturalWidth === 0 && m.getAttribute('src')) hide();
+        m.addEventListener('error', hide);
+    });
+</script>
+</body>
+</html>

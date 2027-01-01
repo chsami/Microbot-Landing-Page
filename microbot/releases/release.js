@@ -3,8 +3,8 @@ const releases = [
         date: new Date('01/01/2027'), //MM/dd/YYYY
         version: '2.6.82',
         icon: 'images/releases/2.6.82/energy-potion.png',
-        title: '2.6.82 Release - Your auto run setting stays put, Quest Helper gets past "this or that" items, and 29 Hub plugins get updates',
-        content: "Scripts no longer change your saved auto run and stamina settings, Quest Helper stops looping at the bank when a quest accepts one item or another, and the walker picks the right Fossil Island rowboat destination. Hub updates to 29 plugins, including [Dro] Script Maker with plain-English instructions, MotherlodeMine, Auto Woodcutting, Sailing, Barrows, [Dro] Zulrah, [Dro] Firecape, QoL and Slayer.",
+        title: '2.6.82 Release - Your auto run setting stays put, Quest Helper gets past "this or that" items, and 30 Hub plugins get updates',
+        content: "Scripts no longer change your saved auto run and stamina settings, Quest Helper stops looping at the bank when a quest accepts one item or another, and the walker picks the right Fossil Island rowboat destination. Hub updates to 30 plugins: Barrows now uses Protect from Melee against tunnel monsters, NPC Tanner trades Ellis without circling his building, and Fletcher lets you change Mode while it runs. Also [Dro] Script Maker with plain-English instructions, MotherlodeMine, Auto Woodcutting, Sailing, [Dro] Zulrah, [Dro] Firecape, QoL and Slayer.",
         author: 'Microbot Team'
     },
     {

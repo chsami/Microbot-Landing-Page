@@ -1,5 +1,37 @@
 const releases = [
     {
+        date: new Date('01/01/2027'), //MM/dd/YYYY
+        version: '2.6.82',
+        icon: 'images/releases/2.6.82/energy-potion.png',
+        title: '2.6.82 Release - Your auto run setting stays put, Quest Helper gets past "this or that" items, and 30 Hub plugins get updates',
+        content: "Scripts no longer change your saved auto run and stamina settings, Quest Helper stops looping at the bank when a quest accepts one item or another, and the walker picks the right Fossil Island rowboat destination. Hub updates to 30 plugins: Barrows now uses Protect from Melee against tunnel monsters, NPC Tanner trades Ellis without circling his building, and Fletcher lets you change Mode while it runs. Also [Dro] Script Maker with plain-English instructions, MotherlodeMine, Auto Woodcutting, Sailing, [Dro] Zulrah, [Dro] Firecape, QoL and Slayer.",
+        author: 'Microbot Team'
+    },
+    {
+        date: new Date('12/27/2026'), //MM/dd/YYYY
+        version: '2.6.81',
+        icon: 'images/releases/2.6.81/quest.png',
+        title: '2.6.81 Release - Quest Helper picks locks and uses safe spots, the walker gets a new map, and AIO Fighter finishes its bank trips',
+        content: "Quest Helper uses Pick-lock on locked objects and fights from the safe spots a quest step names, the walker's map matches the game as of December 23, and AIO Fighter no longer turns back on its way to the bank. Hub fixes to Vorkath, Moons of Peril, Rogues' Den, Herb runner, Auto Smelting, Ensouled Heads, AIO Camdozaal and more, plus two new plugins: Emir's Arena and [Dro] Script Maker.",
+        author: 'Microbot Team'
+    },
+    {
+        date: new Date('12/24/2026'), //MM/dd/YYYY
+        version: '2.6.80',
+        icon: 'images/releases/2.6.80/guardian-essence.png',
+        title: '2.6.80 Release - Antiban waits while you mine, Tutorial Island gets an Assist mode, and fixes for 5 more Hub plugins',
+        content: "Universal Antiban no longer pauses your script while it is still mining, which could leave Guardians of the Rift stuck at the large remains. On the Hub, Tutorial Island's new Assist mode helps you play it yourself, Tempoross loads the cannon again in solo games, Moons of Peril goes back for your grave, plus fixes for [Dro] AIO Slayer, Barrows and GiantsFoundry. Also covers fixes from 2.6.75.",
+        author: 'Microbot Team'
+    },
+    {
+        date: new Date('12/23/2026'), //MM/dd/YYYY
+        version: '2.6.79',
+        icon: 'images/releases/2.6.79/sailing.png',
+        title: "2.6.79 Release - Farm runs reach Anglers' Retreat, the Trailblazer pickaxe counts as mining, and fixes for 10 Hub plugins",
+        content: "The walker takes the rowboat between Corsair Cove and Anglers' Retreat, mining scripts stay on their vein with a Trailblazer Reloaded pickaxe, and Hub fixes to 10 plugins: Farm tree runner breaks one house tablet per trip and waits for compost, Vorkath restocks its bolts, plus Account Starter, Slayer, Gem Crab Killer, Tzhaar Venator, Mahogany Homes, Herb runner, [Dro] Elf Thieving and Demonic Gorillas.",
+        author: 'Microbot Team'
+    },
+    {
         date: new Date('12/08/2026'), //MM/dd/YYYY
         version: '2.6.73',
         icon: 'images/releases/2.6.73/christmas-cracker.png',

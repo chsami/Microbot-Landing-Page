@@ -34,6 +34,31 @@
 
   <!-- Release Notes -->
   <url>
+    <loc>https://www.themicrobot.com/releases/2.6.82.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.themicrobot.com/releases/2.6.81.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.themicrobot.com/releases/2.6.80.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.themicrobot.com/releases/2.6.79.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://www.themicrobot.com/releases/2.6.73.html</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://www.themicrobot.com/releases/2.6.68.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>

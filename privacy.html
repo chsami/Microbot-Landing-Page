@@ -103,7 +103,7 @@
             <h1>Privacy Policy</h1>
             <p class="rn-tagline">What we collect, why, and how long we keep it</p>
             <div class="rn-meta">
-                <span>Last updated <strong>November 26, 2026</strong></span>
+                <span>Last updated <strong>December 25, 2026</strong></span>
             </div>
             <div class="rn-actions">
                 <a class="c-button" href="terms.html">Terms of Service</a>
@@ -123,6 +123,7 @@
                 <li><a href="#website">This website</a></li>
                 <li><a href="#client">The Microbot client</a></li>
                 <li><a href="#ban-reports">Ban reports and script runtime</a></li>
+                <li><a href="#script-help">AI help for a stuck script</a></li>
                 <li><a href="#bug-reports">Bug reports</a></li>
                 <li><a href="#cloud">Microbot Cloud accounts</a></li>
                 <li><a href="#linked">Linked clients and launchers</a></li>
@@ -147,6 +148,7 @@
                 <li><a href="#website">This website</a></li>
                 <li><a href="#client">The Microbot client</a></li>
                 <li><a href="#ban-reports">Ban reports and script runtime</a></li>
+                <li><a href="#script-help">AI help for a stuck script</a></li>
                 <li><a href="#bug-reports">Bug reports</a></li>
                 <li><a href="#cloud">Microbot Cloud accounts</a></li>
                 <li><a href="#linked">Linked clients and launchers</a></li>
@@ -213,6 +215,14 @@
 <li><strong>Playing through a proxy.</strong> If the client runs through a SOCKS proxy, its runtime totals and ban reports also carry the scrambled account ID and say that a proxy is in use. Our server then records the proxy's IP address, as our server sees it, together with the scrambled account ID, so we can tell which proxy IPs get accounts banned. The IP address is stored encrypted. Your home IP address is not recorded this way. If your client is linked to Microbot Cloud, the record is linked to your account too. Right now only Microbot administrators can see this data.</li>
 </ul>
 
+<h2 id="script-help">AI help for a stuck script</h2>
+<p>The Microbot Loader has a setting called <strong>Let the AI pick what a stuck script does next</strong>. It is off until you turn it on. When a script fails the same step twice, it then does two things:</p>
+<ul>
+<li><strong>It asks the AI you chose for the Assistant.</strong> That AI gets a picture of the game and text about what is around you, which can show your character name, other players' names and chat. This goes to your own AI provider under its privacy policy. We don't receive the picture.</li>
+<li><strong>It sends us a short text report.</strong> The report contains the script and its version, the loader version, what failed and how often, the last steps before it, where your character stood in the game, which game window was open, what the AI picked and why, how long it took and whether it helped. The loader takes out character names and world numbers before sending, and leaves out chat, pictures and passwords. We store a one-way code made from your Microbot account, so we can count how many different people have the same problem. We use the reports to fix the scripts.</li>
+</ul>
+<p>Turn the setting off to stop both.</p>
+
 <h2 id="bug-reports">Bug reports</h2>
 <p>When you send a bug report from the client, it contains your description plus the parts you leave ticked:</p>
 <ul>
@@ -258,7 +268,7 @@
 <h2 id="legal-basis">Why we may use your data</h2>
 <p>If you are in the European Economic Area or the United Kingdom, the GDPR requires a legal reason for each use of your data. Ours are:</p>
 <ul>
-<li><strong>Your consent:</strong> Google Analytics on this website. You can withdraw consent at any time.</li>
+<li><strong>Your consent:</strong> Google Analytics on this website, and AI help reports from the Microbot Loader. You can withdraw consent at any time.</li>
 <li><strong>Providing a service you asked for:</strong> your Microbot Cloud account, linked clients and launchers, alerts, and bug reports you send.</li>
 <li><strong>Legitimate interests:</strong> anonymous client data (update checks, session pings, error reports, freeze logs and install counts), ban reports, script runtime and proxy IP records, dashboard usage counts and server logs. We use these to fix bugs, keep the service running and protect it from abuse, and we've designed them to collect as little as possible.</li>
 </ul>
@@ -285,6 +295,7 @@
 <li><strong>Script runtime totals:</strong> 2 years, as daily totals per script with no identifier.</li>
 <li><strong>Proxy IP records:</strong> 30 days after the proxy was last seen. Links between a ban report and the proxy IPs the account used are kept for 180 days.</li>
 <li><strong>Bug reports:</strong> screenshots, logs, game state, plugin settings and diagnostics are deleted after 30 days. The description, status and our replies are kept for 180 days.</li>
+<li><strong>AI help reports from stuck scripts:</strong> 180 days.</li>
 <li><strong>Progress samples:</strong> 31 days.</li>
 <li><strong>Alert history:</strong> 30 days.</li>
 <li><strong>Dashboard screenshots and remote commands:</strong> 15 minutes. Launcher start requests: 1 hour.</li>

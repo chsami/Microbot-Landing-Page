@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Microbot 2.6.81 release notes</title>
+    <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Microbot 2.6.81: Quest Helper picks locks and fights from safe spots, the walker gets a new map, AIO Fighter finishes its bank trips, fixes to more Hub plugins, and two new ones.">
+    <link rel="canonical" href="https://microbot.cloud/releases/2.6.81.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Microbot">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Microbot 2.6.81 release notes">
+    <meta property="og:description" content="Microbot 2.6.81: Quest Helper picks locks and fights from safe spots, the walker gets a new map, AIO Fighter finishes its bank trips, fixes to more Hub plugins, and two new ones.">
+    <meta property="og:image" content="https://microbot.cloud/images/general/logo.png">
+    <meta property="og:url" content="https://microbot.cloud/releases/2.6.81.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Microbot 2.6.81 release notes">
+    <meta name="twitter:description" content="Microbot 2.6.81: Quest Helper picks locks and fights from safe spots, the walker gets a new map, AIO Fighter finishes its bank trips, fixes to more Hub plugins, and two new ones.">
+    <meta name="theme-color" content="#0e0e0e">
+    <link rel="stylesheet" href="../microbot/app.min.css" media="all">
+    <link rel="stylesheet" href="../microbot/341e4a57816af3ba440d891ca87450ff_framework.css.c1bcd9467a7eeb9006567801face652d.css" media="all">
+    <link rel="stylesheet" href="../microbot/20446cf2d164adcc029377cb04d43d17_flags.css.be60c469fe9d673f833faaa74a81e375.css" media="all">
+    <link rel="stylesheet" href="../microbot/90eb5adf50a8c640f633d47fd7eb1778_core.css.730a336650d62c3b59570edc9065b630.css" media="all">
+    <link rel="stylesheet" href="../microbot/5a0da001ccc2200dc5625c3f3934497d_core_responsive.css.1d08c9ed37ed1cae43d3985a3b2316ad.css" media="all">
+    <link rel="stylesheet" href="../microbot/releases/releases.css">
+</head>
+<body style="background-color:black !important;" class="rn-page ipsApp ipsApp_front ipsClearfix ipsJS_has ipsApp_noTouch">
+<header class="c-header">
+    <!-- Event Start -->
+    <div class="c-events-block py-2">
+        <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
+            <div></div>
+            <a href="https://discord.gg/zaGrfqFEWE" target="_blank" rel="noreferrer noopener"
+               class="c-events-block__right d-flex flex-row align-items-center">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24px" class="me-2" viewBox="0 0 71 55"><title>logo
+                    discord</title>
+                    <g fill="none" class="nc-icon-wrapper">
+                        <g clip-path="url(#clip0)">
+                            <path d="M60.105 4.898A58.55 58.55 0 0 0 45.653.415a.22.22 0 0 0-.233.11 40.784 40.784 0 0 0-1.8 3.697c-5.456-.817-10.886-.817-16.23 0-.485-1.164-1.201-2.587-1.828-3.697a.228.228 0 0 0-.233-.11 58.386 58.386 0 0 0-14.451 4.483.207.207 0 0 0-.095.082C1.578 18.73-.944 32.144.293 45.39a.244.244 0 0 0 .093.167c6.073 4.46 11.955 7.167 17.729 8.962a.23.23 0 0 0 .249-.082 42.08 42.08 0 0 0 3.627-5.9.225.225 0 0 0-.123-.312 38.772 38.772 0 0 1-5.539-2.64.228.228 0 0 1-.022-.378c.372-.279.744-.569 1.1-.862a.22.22 0 0 1 .23-.03c11.619 5.304 24.198 5.304 35.68 0a.219.219 0 0 1 .233.027c.356.293.728.586 1.103.865a.228.228 0 0 1-.02.378 36.384 36.384 0 0 1-5.54 2.637.227.227 0 0 0-.121.315 47.249 47.249 0 0 0 3.624 5.897.225.225 0 0 0 .249.084c5.801-1.794 11.684-4.502 17.757-8.961a.228.228 0 0 0 .092-.164c1.48-15.315-2.48-28.618-10.497-40.412a.18.18 0 0 0-.093-.084zm-36.38 32.427c-3.497 0-6.38-3.211-6.38-7.156 0-3.944 2.827-7.156 6.38-7.156 3.583 0 6.438 3.24 6.382 7.156 0 3.945-2.827 7.156-6.381 7.156zm23.593 0c-3.498 0-6.38-3.211-6.38-7.156 0-3.944 2.826-7.156 6.38-7.156 3.582 0 6.437 3.24 6.38 7.156 0 3.945-2.798 7.156-6.38 7.156z"
+                                  fill="currentColor"></path>
+                        </g>
+                        <defs>
+                            <clippath id="clip0">
+                                <path fill="currentColor" d="M0 0h71v55H0z"></path>
+                            </clippath>
+                        </defs>
+                    </g>
+                </svg>
+                <p class="mb-0">Join us on Discord</p>
+            </a>
+        </div>
+    </div>
+    <div class="c-border-red mb-2"></div>
+    <!-- Event End -->      <!-- Navigation Start -->
+    <nav class="c-nav navbar navbar-expand-sm py-2" style="flex-wrap:nowrap;justify-content: flex-start">
+        <div class="container align-items-stretch">
+            <a class="navbar-brand me-0 me-lg-3 me-xl-5" href="../index.html">
+                <img src="../microbot/logo.png" class="c-nav__logo" loading="lazy" alt="logo">
+            </a>
+            <div class="p-3 p-xl-0" style="line-height: 2rem;width: 100%;" id="navbarMenu">
+                <ul class="navbar-nav me-auto text-center text-xl-left gap-3 gap-xl-4">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://www.github.com/chsami/microbot" target="_blank">Github</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://discord.gg/zaGrfqFEWE" target="_blank">Discord</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://chatgpt.com/g/g-LM0fGeeXB-microbot-documentation"
+                           target="_blank">ChatGPT</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../releases.html">Releases</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../plugins.html">Plugins</a>
+                    </li>
+                </ul>
+            </div>
+
+            <ul id="elMobileNav"
+                class="ipsList_inline ipsResponsive_hideDesktop ipsResponsive_block my-auto d-flex gx-2"
+                data-controller="core.front.core.mobileNav" data-default="all">
+
+                <li class="navbar-toggler my-auto py-3 position-relative" data-ipsdrawer=""
+                    data-ipsdrawer-drawerelem="#elMobileDrawer">
+                    <a href="#">
+                        <i class="fa fa-navicon"></i>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <!-- Navigation End -->
+</header>
+
+<main>
+    <section class="rn-hero">
+        <div class="container">
+            <div>
+            <div class="rn-eyebrow">Release notes</div>
+            <h1>Microbot 2.6.81</h1>
+            <p class="rn-tagline">Quest Helper picks locks and uses safe spots, the walker gets a new map, and AIO Fighter finishes its bank trips</p>
+            <div class="rn-meta">
+                <span><strong>December 27, 2026</strong></span>
+                <span>by Microbot Team</span>
+            </div>
+            <div class="rn-actions">
+                <a class="c-button c-button--primary" href="../index.html">Download Microbot</a>
+                <a class="c-button" href="../releases.html">All releases</a>
+            </div>
+            </div>
+            <div class="rn-hero-art"><img class="rn-sprite" src="../images/releases/2.6.81/quest.png" alt=""></div>
+        </div>
+    </section>
+
+    <div class="rn-shell">
+        <div class="rn-layout">
+        <aside class="rn-toc" aria-label="In this release">
+            <div class="rn-toc-title">In this release</div>
+            <ol>
+                <li><a href="#quest">Quest Helper</a></li>
+                <li><a href="#walker">Walker map</a></li>
+                <li><a href="#client">More client fixes</a></li>
+                <li><a href="#fighter">AIO Fighter</a></li>
+                <li><a href="#hub-fixes">More Hub fixes</a></li>
+                <li><a href="#new">New on the Hub</a></li>
+                <li><a href="#earlier">Hub fixes from December 27</a></li>
+                <li><a href="#update">How to update</a></li>
+            </ol>
+        </aside>
+        <article class="rn-article">
+            <details class="rn-toc-mobile">
+                <summary>In this release</summary>
+                <ol>
+                <li><a href="#quest">Quest Helper</a></li>
+                <li><a href="#walker">Walker map</a></li>
+                <li><a href="#client">More client fixes</a></li>
+                <li><a href="#fighter">AIO Fighter</a></li>
+                <li><a href="#hub-fixes">More Hub fixes</a></li>
+                <li><a href="#new">New on the Hub</a></li>
+                <li><a href="#earlier">Hub fixes from December 27</a></li>
+                <li><a href="#update">How to update</a></li>
+                </ol>
+            </details>
+<p class="rn-lede">2.6.81 is a round of fixes. Quest Helper picks locks and fights from the safe spots that a quest step names, and the walker has a new map of the game world. On the Hub, AIO Fighter finishes its bank trips and seven more plugins get fixes. This page also covers the Hub update of December 27, which added two new plugins.</p>
+<h2 id="quest">Quest Helper picks locks and uses safe spots</h2>
+<h3>Locked doors, chests and trapdoors</h3>
+<div class="rn-compare">
+<div class="is-before">
+<div class="rn-compare-label">Before</div>
+<p>When a quest step told you to pick a lock, Quest Helper could keep clicking Open on the locked object forever.</p>
+</div>
+<div class="is-after">
+<div class="rn-compare-label">Now</div>
+<p>It uses Pick-lock. The status shows how often it failed, and if your Thieving level is too low it stops and tells you.</p>
+</div>
+</div>
+<h3>Safe spots</h3>
+<p><img alt="" class="rn-sprite rn-inline-icon" src="../images/releases/2.6.81/quest.png"/>Some quest steps name a safe spot, such as the ones for the black demon and Dad. With a ranged weapon or an autocast spell, Quest Helper now walks to the nearest one once the fight has started and attacks from there. If it can't reach the spot, it says so and fights normally. With a melee weapon it fights as before.</p>
+<h2 id="walker">The walker has a new map</h2>
+<p><img alt="" class="rn-sprite rn-inline-icon" src="../images/releases/2.6.81/walker.png"/>The walker finds its way with a map of what you can and can't walk through. That map was from August and now matches the game as of December 23. We also added 134 routes through doors that need a key, a skill or a quest, such as the Ardougne Sewers gate, the Chaos Druid Tower and the magic doors in Zanaris.</p>
+<p>One place is closed for now: the walker no longer enters King Awowogei's palace on Ape Atoll, so walk in yourself.</p>
+<h2 id="client">More client fixes</h2>
+<ul class="rn-iconlist">
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.81/bank.png"/></span><strong>Grand Exchange.</strong> Collecting a single offer could fail with an error. It no longer does.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.81/quest.png"/></span><strong>Quest items in the Grand Exchange search.</strong> We fixed an error that could come up when Quest Helper worked out which items to show.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.81/world-hopper.png"/></span><strong>Default World and World Hopper.</strong> Worlds that the world list gives no region for can now be set as your default world and hopped to.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.81/attack.png"/></span><strong>Crimson kisten.</strong> You can now pick it as a special attack weapon in AIO Fighter and QoL.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.81/microbot-hub.png"/></span><strong>Outdated plugins no longer freeze the game.</strong> A Hub plugin made for an older client could freeze everything while it handled a game event. The client now carries on, though that part of the plugin won't work until the plugin is updated.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.81/antiban.png"/></span><strong>Antiban.</strong> Stopping a script no longer causes an error while the antiban is reading your play style.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.81/microbot-hub.png"/></span><strong>Turning off music.</strong> Scripts that turn off the music now wait for the audio settings to load instead of failing.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.81/microbot-hub.png"/></span><strong>Proxy password in the log.</strong> If you use a proxy with a login, the client wrote that login to <code>client.log</code> at startup. It now hides it. Logs from before this update can still contain it, so check them before you share one.</li>
+</ul>
+<h3>For script makers</h3>
+<ul class="rn-iconlist">
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.81/attack.png"/></span><strong>Older NPC attack call.</strong> Scripts that still use <code>Rs2Npc.attack(NPC)</code> no longer fail with a client thread error.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.81/agent-server.png"/></span><strong>Agent Server 1.0.2.</strong> The Grand Exchange commands check your coins and items first and confirm the result afterwards, and there is a new <code>/ge/open</code>. <code>/ge/abort</code> now only cancels an offer. Call <code>/ge/collect</code> after it to collect.</li>
+</ul>
+<h2 id="fighter">AIO Fighter 2.2.29</h2>
+<ul class="rn-iconlist">
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.81/bank.png"/></span><strong>Finishes the bank trip.</strong> The plugin could turn around on its way to the bank and walk back to the fight area. It now banks first, and also before it gets a new slayer task.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.81/attack.png"/></span><strong>Picks up small arrow stacks.</strong> <strong>Auto loot arrows</strong> ignored stacks of fewer than 10. It now picks up stacks of 2 or more. Single arrows are only picked up if they match your <strong>Loot Style</strong>.</li>
+</ul>
+<h2 id="hub-fixes">More Hub fixes</h2>
+<ul class="rn-iconlist">
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.81/vorkath-head.png"/></span><strong>Vorkath 1.3.23:</strong> during the acid phase your character stood still for a moment at each end of the row. It now turns around sooner. With 4 or fewer safe tiles in the row it can still pause briefly.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.81/prayer.png"/></span><strong>Moons of Peril 1.0.20:</strong> the plugin reacts sooner when the lit circle moves during normal attacks. It can still be late during special attacks.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.81/thieving.png"/></span><strong>Rogues' Den 1.0.8:</strong> in the maze, the plugin could skip ahead to a later part and get stuck behind a wall. It now finishes the current step first.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.81/farming-patch.png"/></span><strong>Herb runner 1.2.10:</strong> with <strong>Allotment Seed Type</strong> on Best available, one or two leftover seeds made it skip the remaining allotments. It now plants the next best seed you have at least 3 of.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.81/smithing.png"/></span><strong>Auto Smelting 1.0.8:</strong> a partly filled coal bag was never topped up, so trips made fewer bars. The plugin now empties the bag at the bank and fills it again.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.81/magic.png"/></span><strong>Ensouled Heads 1.0.5:</strong> the plugin could leave for the bank before the last reanimated monster was dead. It now fights that one first.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.81/mining.png"/></span><strong>AIO Camdozaal 1.0.3:</strong> it leaves golems alone that another player is fighting. If none are free, the status says so.</li>
+</ul>
+<h2 id="new">New on the Hub</h2>
+<p>Both plugins came with the Hub update of December 27.</p>
+<h3>Emir's Arena</h3>
+<p><img alt="" class="rn-sprite rn-inline-icon" src="../images/releases/2.6.81/attack.png"/>Plays ranked 1v1 duels at Emir's Arena for Arena Reward Points, which you need for imbues. Start at the Grand Exchange or at the arena, set a points goal, and it stops when you get there. It leaves each duel at once, so it is there for the points and not for winning. You need membership, and you buy the rewards yourself. From the Grand Exchange it also buys rings of dueling and rings of wealth with your coins. Set <strong>Rings to keep in bank</strong> to 0 if you don't want that.</p>
+<h3>[Dro] Script Maker</h3>
+<p><img alt="" class="rn-sprite rn-inline-icon" src="../images/releases/2.6.81/microbot-hub.png"/>Turns something you played yourself into a plugin, without writing code. Record a few rounds with <strong>[Dro] Recorder</strong>, pick the recording in Script Maker's settings and click <strong>Build &amp; Sideload JAR</strong>. Your new plugin then shows up in the plugin list.</p>
+<h2 id="earlier">Hub fixes from December 27</h2>
+<ul class="rn-iconlist">
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.81/guardian-essence.png"/></span><strong>GuardiansOfTheRift 1.5.20:</strong> places charged cells on empty cell tiles.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.81/prayer.png"/></span><strong>Moons of Peril 1.0.19:</strong> at the Blood Moon, the plugin kept attacking the boss when a jaguar appeared. It now deals with the jaguar.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.81/saw.png"/></span><strong>Mahogany Homes 0.0.26:</strong> only climbs ladders that belong to the house you are working on.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.81/mining.png"/></span><strong>ShootingStar 1.4.15:</strong> on a free-to-play account it stops trying to hop to members worlds and hides the stars there.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.81/smithing.png"/></span><strong>BlastoiseFurnace 1.2.11:</strong> with too few coins for the coffer, the plugin stopped without saying why. It now shows how many coins it needs and found, and keeps going while the coffer still has some.</li>
+<li><span class="rn-li-icon"><img alt="" class="rn-sprite" src="../images/releases/2.6.81/zenyte-shard.png"/></span><strong>Demonic Gorillas 1.2.6:</strong> this is the version number we promised in the 2.6.79 notes. If you already have the plugin, the Hub now offers you the reworked targeting.</li>
+</ul>
+<h2 id="update">How to update</h2>
+<p><img alt="" class="rn-sprite rn-inline-icon" src="../images/releases/2.6.81/microbot-hub.png"/>Restart Microbot to get client 2.6.81. Then open the Microbot Hub panel and update the plugins you use from their rows. Search there for Emir's Arena and [Dro] Script Maker if you want to try them. Your settings stay as they are.</p>
+<p class="rn-credit">Game images © Jagex Ltd., via the <a href="https://oldschool.runescape.wiki" rel="noopener" target="_blank">Old School RuneScape Wiki</a>.</p>
+
+<nav class="rn-pager" aria-label="More releases">
+    <a class="rn-pager-prev" href="2.6.80.html"><small>Previous release</small><span>2.6.80</span></a>
+    <a class="rn-pager-next" href="2.6.82.html"><small>Next release</small><span>2.6.82</span></a>
+</nav>
+        </article>
+        </div>
+    </div>
+</main>
+
+<footer class="c-footer pt-5">
+    <div class="container">
+        <div class="row justify-content-center align-items-start g-4">
+            <div class="text-center" style="width:20rem">
+                <img src="../microbot/logo.png" class="c-footer--logo" loading="lazy" alt="footer">
+                <div class="c-content-divider mt-3 mb-3"></div>
+                <ul class="d-flex align-items-center justify-content-center gap-4 m-auto text-center">
+                    <li>
+                        <a href="https://discord.gg/zaGrfqFEWE" target="_blank" rel="noreferrer noopener">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24px" viewBox="0 0 71 55"><title>logo
+                                discord</title>
+                                <g fill="none" class="nc-icon-wrapper">
+                                    <g clip-path="url(#clip0)">
+                                        <path d="M60.105 4.898A58.55 58.55 0 0 0 45.653.415a.22.22 0 0 0-.233.11 40.784 40.784 0 0 0-1.8 3.697c-5.456-.817-10.886-.817-16.23 0-.485-1.164-1.201-2.587-1.828-3.697a.228.228 0 0 0-.233-.11 58.386 58.386 0 0 0-14.451 4.483.207.207 0 0 0-.095.082C1.578 18.73-.944 32.144.293 45.39a.244.244 0 0 0 .093.167c6.073 4.46 11.955 7.167 17.729 8.962a.23.23 0 0 0 .249-.082 42.08 42.08 0 0 0 3.627-5.9.225.225 0 0 0-.123-.312 38.772 38.772 0 0 1-5.539-2.64.228.228 0 0 1-.022-.378c.372-.279.744-.569 1.1-.862a.22.22 0 0 1 .23-.03c11.619 5.304 24.198 5.304 35.68 0a.219.219 0 0 1 .233.027c.356.293.728.586 1.103.865a.228.228 0 0 1-.02.378 36.384 36.384 0 0 1-5.54 2.637.227.227 0 0 0-.121.315 47.249 47.249 0 0 0 3.624 5.897.225.225 0 0 0 .249.084c5.801-1.794 11.684-4.502 17.757-8.961a.228.228 0 0 0 .092-.164c1.48-15.315-2.48-28.618-10.497-40.412a.18.18 0 0 0-.093-.084zm-36.38 32.427c-3.497 0-6.38-3.211-6.38-7.156 0-3.944 2.827-7.156 6.38-7.156 3.583 0 6.438 3.24 6.382 7.156 0 3.945-2.827 7.156-6.381 7.156zm23.593 0c-3.498 0-6.38-3.211-6.38-7.156 0-3.944 2.826-7.156 6.38-7.156 3.582 0 6.437 3.24 6.38 7.156 0 3.945-2.798 7.156-6.38 7.156z"
+                                              fill="currentColor"></path>
+                                    </g>
+                                    <defs>
+                                        <clippath id="clip0">
+                                            <path fill="currentColor" d="M0 0h71v55H0z"></path>
+                                        </clippath>
+                                    </defs>
+                                </g>
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://github.com/chsami/microbot/releases" target="_blank" rel="noreferrer noopener">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24px" viewBox="0 0 16 16"><title>data
+                                download</title>
+                                <g fill="currentColor" class="nc-icon-wrapper">
+                                    <path d="M14,10a1,1,0,0,0-1,1v2H3V11a1,1,0,0,0-2,0v2a2,2,0,0,0,2,2H13a2,2,0,0,0,2-2V11A1,1,0,0,0,14,10Z"></path>
+                                    <path data-color="color-2"
+                                          d="M7.293,10.707a1,1,0,0,0,1.414,0l4-4a1,1,0,1,0-1.414-1.414L9,7.586V2A1,1,0,0,0,7,2V7.586L4.707,5.293A1,1,0,0,0,3.293,6.707Z"></path>
+                                </g>
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <div class="c-footer-cc py-2 mt-5">
+        <div class="container">
+            <p class="text-center c-text-faded mb-0">Microbot © 2026. All Rights Reserved. - <a href="../privacy.html"
+                                                                                                target="_blank">Privacy
+                Policy</a> -
+                <a href="../terms.html"
+                   target="_blank">Terms of service</a></p>
+        </div>
+    </div>
+</footer>
+<script>
+    document.querySelectorAll('.rn-article img, .rn-article video').forEach(function (m) {
+        function hide() {
+            var box = m.closest('.rn-gallery') && m.closest('.rn-gallery').children.length > 1 ? m : (m.closest('figure') || m);
+            box.style.display = 'none';
+        }
+        if (m.tagName === 'IMG' && m.complete && m.naturalWidth === 0 && m.getAttribute('src')) hide();
+        m.addEventListener('error', hide);
+    });
+</script>
+</body>
+</html>
